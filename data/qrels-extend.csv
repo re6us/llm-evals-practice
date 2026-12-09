@@ -3481,3 +3481,167 @@ q061,50454534,0,False,"About AI-generated games, not reviving old games",judge-v
 q061,50382042,0,False,Nostalgic favorite-game remark; no obstacles mentioned,judge-v2,claude-haiku-5-5
 q061,50458998,0,True,"Legacy software rewrites, not reviving old games",judge-v2,claude-haiku-5-5
 q064,50487549,0,False,Discusses Rust lints and LLM code quality; nothing about Slint or UIs,judge-v2,claude-haiku-5-5
+q001,50458287,1,True,Key-management setup; mentions avoiding agent exposure but no risk analysis,judge-v2,claude-haiku-5-5
+q001,50456568,2,True,Explains cached-key use by consented programs and supply-chain compromise risk,judge-v2,claude-haiku-5-5
+q004,50402198,1,True,Distro-switching anecdote; mentions keeping up with CVEs but no delay cause,judge-v2,claude-haiku-5-5
+q004,50392523,2,True,Maintainer describes triage and fix-review cost burden behind security backlog,judge-v2,claude-haiku-5-5
+q004,50373995,1,False,"Security update topic, but only a workaround pointer; no reason for delay",judge-v2,claude-haiku-5-5
+q004,50381560,1,True,Vendor QA pressure and skipped testing; tangential to patch delays,judge-v2,claude-haiku-5-5
+q004,50366043,0,False,Embedded software cost discussion; nothing about security patches,judge-v2,claude-haiku-5-5
+q007,50405433,0,True,"Minoan/Thera history; no ancient DNA, only a passing remark on myths",judge-v2,claude-haiku-5-5
+q009,50368631,1,True,"Finetuning experience, but about quantization, not prompted-vs-finetuned comparison",judge-v2,claude-haiku-5-5
+q012,50389285,1,True,"Claims nobody reads ToS, but no evidence or reasoning behind it",judge-v2,claude-haiku-5-5
+q012,50444811,2,True,"First-hand: author read the permissions and privacy policy, declined, uninstalled",judge-v2,claude-haiku-5-5
+q012,50389383,2,True,"Says the training clause is bolded and plain in the ToS, findable by reading",judge-v2,claude-haiku-5-5
+q012,50389672,1,False,Workspace-as-workaround advice; says nothing about whether people read consent terms,judge-v2,claude-haiku-5-5
+q013,50393303,1,True,Lists JS drive-by attack vectors but never links them to ads,judge-v2,claude-haiku-5-5
+q014,50487370,0,False,Supply-chain GHSA issuance; nothing about notifying infected sites,judge-v2,claude-haiku-5-5
+q014,50347564,1,True,"Reporting a compromise to a vendor, but no view on notifying site owners",judge-v2,claude-haiku-5-5
+q014,50435537,0,False,Vulnerability market economics; not about notifying infected site owners,judge-v2,claude-haiku-5-5
+q015,50362554,1,True,"Accountability and transparency theme, but no claim about punishing mistakes",judge-v2,claude-haiku-5-5
+q015,50403045,1,True,"Expects punishment for bad security, but says nothing on whether it works",judge-v2,claude-haiku-5-5
+q015,50388111,1,True,"Anecdote of firing for a security lapse, but no view on whether firing improves safety",judge-v2,claude-haiku-5-5
+q016,50345699,1,True,"Discusses trust in Chinese-linked AI, but not whether regulation drives adoption",judge-v2,claude-haiku-5-5
+q018,50496710,1,True,"Tech layoffs from AI, not H1B or offshoring; no usable fact on the question",judge-v2,claude-haiku-5-5
+q018,50450460,1,True,Predicts AI-driven layoffs; does not address H1B or offshoring blame,judge-v2,claude-haiku-5-5
+q019,50469433,1,True,AI financing and bubble talk; nothing on Anthropic's debt capacity,judge-v2,claude-haiku-5-5
+q019,50480717,2,True,Says Anthropic revenue rests on five customers who could cut spend,judge-v2,claude-haiku-5-5
+q019,50451009,2,True,Argues a bubble pop would thin Anthropic's ARR; no debt figures,judge-v2,claude-haiku-5-5
+q023,50476355,1,True,Forum closure and Ask Different pointer; no usefulness claim,judge-v2,claude-haiku-5-5
+q023,50462847,0,True,General Apple ecosystem gripe; does not address support forum usefulness,judge-v2,claude-haiku-5-5
+q024,50358672,0,False,Only mentions a jailbroken nav clock; no view on whether it's worth it,judge-v2,claude-haiku-5-5
+q025,50357345,2,True,"Argues prescriptive correctness is instinctual and useful for group cohesion; a position with reasons, though it discusses word meaning more than writing strictness.",judge-v2,claude-haiku-5-5
+q026,50452357,1,True,Sentience panic talk; on AI subject but not on how it is described,judge-v2,claude-haiku-5-5
+q026,50455455,2,False,Clear position that sentience talk anthropomorphizes and the definition is vacuous,judge-v2,claude-haiku-5-5
+q026,50497883,2,False,"Concrete examples of anthropomorphic verbs in model output (names, holds, says, took)",judge-v2,claude-haiku-5-5
+q026,50401082,2,True,Observes Claude personifies ('wants' vs 'requires'); a specific example,judge-v2,claude-haiku-5-5
+q027,50459906,2,True,"First-hand: self-taught teen shipped commercial assembly code, no CS background",judge-v2,claude-haiku-5-5
+q027,50459932,2,True,"Self-taught 6809 coder calls himself good, not great; first-hand but thin",judge-v2,claude-haiku-5-5
+q028,50327599,2,True,Explains socket failure mechanism behind Arecibo collapse; never mentions radio emissions directly,judge-v2,claude-haiku-5-5
+q031,50354708,2,False,"Site overrides native right-click menu, so it stops working normally",judge-v2,claude-haiku-5-5
+q031,50496595,1,True,"App-drawn context menu and clipboard security, but not websites or breakage",judge-v2,claude-haiku-5-5
+q031,50378665,2,False,Div-based sidebar breaks right-click open-in-new-tab; concrete breakage,judge-v2,claude-haiku-5-5
+q031,50495357,1,True,"Discusses app-presented paste menus and clipboard security, not website UI breakage",judge-v2,claude-haiku-5-5
+q031,50393223,2,False,JS-drawn page blocks context menu and address bar updates on click,judge-v2,claude-haiku-5-5
+q031,50424591,2,False,"Custom-rendered app breaks copy, right-click menu, swipe back, and is slow",judge-v2,claude-haiku-5-5
+q032,50449301,2,True,Position that cognitive work value trends to zero; implies programmer jobs lose value,judge-v2,claude-haiku-5-5
+q032,50367865,2,True,Position that LLMs shrink dev hiring and consulting; reasoned via economics,judge-v2,claude-haiku-5-5
+q032,50453146,1,False,"Mentions coding models in engineering, but says nothing on jobs or help",judge-v2,claude-haiku-5-5
+q032,50426089,2,False,"First-hand use of Claude Code for engineering work, handing off more",judge-v2,claude-haiku-5-5
+q032,50347218,2,True,"Claims agents make implementation trivial, shifting hiring criteria",judge-v2,claude-haiku-5-5
+q032,50348499,1,True,Historical IT job growth; only loosely tied to AI coding tools,judge-v2,claude-haiku-5-5
+q032,50448167,2,True,Argues against job loss via token-cost and access limits; first-hand security view,judge-v2,claude-haiku-5-5
+q033,50407806,2,True,"First-hand experiment: LLM asm quality comparable, token cost higher",judge-v2,claude-haiku-5-5
+q033,50371289,2,False,"Position with reasons: experienced users get maintainable, high-quality output",judge-v2,claude-haiku-5-5
+q033,50499538,2,False,First-hand experience: prompting determines quality; cleanup improved vibe-coded output,judge-v2,claude-haiku-5-5
+q033,50364617,1,True,"Claims AI adds debt faster, but gives no reasoning or evidence",judge-v2,claude-haiku-5-5
+q033,50364595,2,True,"Reasoned comparison: AI code has bugs, but legacy code does too",judge-v2,claude-haiku-5-5
+q033,50421755,2,True,"First-hand report: LLM code decent, faster, standards depend on project",judge-v2,claude-haiku-5-5
+q033,50390565,1,True,Product pitch about code quality; no usable evidence on the question,judge-v2,claude-haiku-5-5
+q034,50379101,1,False,"Discusses AI proofs and understanding, but gives no verifiable discovery",judge-v2,claude-haiku-5-5
+q034,50341641,1,True,"Asserts LLMs solved a millennium problem, but unsourced and sarcastic",judge-v2,claude-haiku-5-5
+q034,50485359,2,True,Argues AlphaFold was not a new contribution; a reasoned position on the question,judge-v2,claude-haiku-5-5
+q034,50348638,0,False,"About agent intent and product pitch, not AI discovery",judge-v2,claude-haiku-5-5
+q034,50356513,2,True,Fact that OpenAI proofs lack Lean verification; bears on verifiability,judge-v2,claude-haiku-5-5
+q034,50394618,1,True,Hearsay that OpenAI solves math problems this way; no specifics,judge-v2,claude-haiku-5-5
+q037,50492449,1,True,"Names the CrowdStrike update that grounded flights, but takes no position on programmer reliability",judge-v2,claude-haiku-5-5
+q037,50396935,0,False,"About ad targeting and tech data; airline mention is incidental, not the outage",judge-v2,claude-haiku-5-5
+q038,50492057,2,True,"Argues ordinary failure: aging FAA systems and frequent cloud outages, not attack",judge-v2,claude-haiku-5-5
+q039,50496294,1,True,"Names a different scanner-transcription tool, not the flight-shutdown tracker",judge-v2,claude-haiku-5-5
+q040,50405264,2,True,"Gives concrete timings on RTX 3090 and 5090, though for video diffusion",judge-v2,claude-haiku-5-5
+q040,50373227,2,False,First-hand report of a 27B model crawling on a 12GB RTX 3060,judge-v2,claude-haiku-5-5
+q040,50378847,2,True,Says P40-hosted models are slow enough to use only when time allows,judge-v2,claude-haiku-5-5
+q041,50464908,1,True,"Mac/Hackintosh cost talk; prices rising, but nothing on business-only access",judge-v2,claude-haiku-5-5
+q041,50430974,1,True,Nvidia startup funding and GPU concentration; not about consumer access,judge-v2,claude-haiku-5-5
+q041,50485478,1,True,"Homelab hobbyist compute limits and RAM prices; weak, no usable fact",judge-v2,claude-haiku-5-5
+q041,50503260,2,True,First-hand claim that consumers cannot afford gaming GPUs anymore,judge-v2,claude-haiku-5-5
+q041,50387767,2,False,Concrete fact: a 27B model runs locally on a single 3090,judge-v2,claude-haiku-5-5
+q041,50371455,1,True,Long rant on hardware prices and market power; no concrete access evidence,judge-v2,claude-haiku-5-5
+q041,50380152,1,True,Notes RAM and GPU price spikes; thin on the access question,judge-v2,claude-haiku-5-5
+q041,50465280,1,True,"Asks whether to buy datacenter GPUs; a question, not an answer",judge-v2,claude-haiku-5-5
+q041,50444402,1,True,Renting inference from providers for open weights; tangential to ownership access,judge-v2,claude-haiku-5-5
+q042,50485478,1,True,Brief RAM-price complaint with no usable detail on home upgrades,judge-v2,claude-haiku-5-5
+q042,50393049,0,False,About an AI R&D report; RAM shortage is only a passing aside,judge-v2,claude-haiku-5-5
+q043,50407410,1,True,"Argues quality must be checked, but gives no measured effect",judge-v2,claude-haiku-5-5
+q043,50348402,2,False,First-hand report: IQ2_XXS quant less smart but usable,judge-v2,claude-haiku-5-5
+q043,50374909,2,False,First-hand report: IQ1_M quants held up well,judge-v2,claude-haiku-5-5
+q043,50426852,2,False,Benchmarks say IQ2_XS matches IQ3_S at lower VRAM,judge-v2,claude-haiku-5-5
+q043,50410266,1,True,Uses IQ3_S locally but says nothing about quality loss,judge-v2,claude-haiku-5-5
+q044,50350108,1,True,"Agent tracking via Kanban, but for marketing posts, not coding bots",judge-v2,claude-haiku-5-5
+q044,50375407,2,False,"Describes concrete orchestration: chief-of-staff agent, beads, Remuda monitoring workers",judge-v2,claude-haiku-5-5
+q044,50403791,2,True,Saves and restores tmux sessions running coding agents across restarts,judge-v2,claude-haiku-5-5
+q044,50374298,1,True,Says little orchestration is needed; no tracking method described,judge-v2,claude-haiku-5-5
+q044,50378847,2,True,Plan files and handoff notes keep long-running agent tasks on track,judge-v2,claude-haiku-5-5
+q044,50454586,0,False,Terminal multiplexer discussion with no mention of coding agents,judge-v2,claude-haiku-5-5
+q044,50378856,2,False,Herdr organizes multiple projects and agents; reviewer/planner split described,judge-v2,claude-haiku-5-5
+q044,50477678,2,True,"Names Conductor, a multi-agent orchestration tool, usable as a pointer",judge-v2,claude-haiku-5-5
+q044,50436973,2,False,Opus orchestrates and reviews delegated work from other models,judge-v2,claude-haiku-5-5
+q044,50374344,1,True,"Mostly single-agent use; says no orchestration, little tracking detail",judge-v2,claude-haiku-5-5
+q044,50478312,1,True,"Names Herdr as a switch, but gives no how or why",judge-v2,claude-haiku-5-5
+q044,50373208,2,False,"First-hand setup: lets Claude spawn its own agents, no extra orchestration",judge-v2,claude-haiku-5-5
+q044,50409004,2,True,Says state lives inside the agent and terminal handles resume; tracking approach,judge-v2,claude-haiku-5-5
+q045,50480617,2,True,"Asserts AI gives large productivity gains, with a capacity argument; no evidence",judge-v2,claude-haiku-5-5
+q045,50495691,1,True,"Cites 6-10x productivity claim, but about business tools generally, not coding bots",judge-v2,claude-haiku-5-5
+q045,50482044,1,False,"Agent-team experience, but says nothing about productivity gains",judge-v2,claude-haiku-5-5
+q045,50378250,2,False,"First-hand report: 500k LOC app, 500+ hours, productivity rose with newer models",judge-v2,claude-haiku-5-5
+q046,50425112,1,False,"Comments on local inference cost, not what hardware people use",judge-v2,claude-haiku-5-5
+q046,50495531,2,False,First-hand laptop setup and speed; VRAM limit explains failure,judge-v2,claude-haiku-5-5
+q046,50434001,2,False,"Names concrete hardware: M1 Max, DL380 Xeon farm, RTX 5070ti",judge-v2,claude-haiku-5-5
+q046,50459403,1,False,Mentions local switch but gives no hardware details,judge-v2,claude-haiku-5-5
+q046,50373227,2,False,"Names RTX 3060 12GB, 64GB RAM desktop running local coding model",judge-v2,claude-haiku-5-5
+q046,50377358,2,True,Gives PCIe bandwidth limits for GPU offload setup; coding-model context,judge-v2,claude-haiku-5-5
+q046,50498355,1,False,Wants local Claude-like coding; no hardware mentioned,judge-v2,claude-haiku-5-5
+q046,50428996,2,False,Recommends hardware tiers: 6GB NVIDIA GPU versus CPU-only devices,judge-v2,claude-haiku-5-5
+q046,50431599,2,True,Hardware analysis of home inference chip vs consumer GPU; not current usage,judge-v2,claude-haiku-5-5
+q047,50373324,2,True,first-hand claim that subscriptions beat OpenRouter on value,judge-v2,claude-haiku-5-5
+q048,50500373,2,True,"Argues the workplace relationships, not the cheating, are the core problem; partial comparison",judge-v2,claude-haiku-5-5
+q049,50503206,1,True,"Covers Nvidia's bubble-related counterparty risk, not Huang's departure",judge-v2,claude-haiku-5-5
+q050,50429348,2,True,Links Huang's relationship to a federal chip-smuggling probe involving Nvidia,judge-v2,claude-haiku-5-5
+q053,50448167,1,True,"AI security review mentioned only as a job-loss prediction, no evidence",judge-v2,claude-haiku-5-5
+q053,50499298,2,True,"First-hand: AI review passes found ~100 issues; defects, not explicitly security",judge-v2,claude-haiku-5-5
+q053,50375407,1,False,"Agentic code review in a workflow, but no vulnerability-finding result",judge-v2,claude-haiku-5-5
+q053,50402198,1,True,Distro/kernel discussion; only a vague hope that LLM-found issues will decline,judge-v2,claude-haiku-5-5
+q053,50393436,2,False,First-hand: LLM on decompiled apps repeatedly found hardcoded credentials,judge-v2,claude-haiku-5-5
+q053,50443798,1,True,Speculates about malicious model owners exploiting bugs; no usable answer,judge-v2,claude-haiku-5-5
+q053,50392441,2,False,"AI-found kernel bugs claim; results need human steering, past claims were false positives",judge-v2,claude-haiku-5-5
+q054,50429983,1,True,"Same Ubuntu patch-delay topic, but only comments on CVE severity scoring",judge-v2,claude-haiku-5-5
+q056,50420910,1,True,Asks about LLM tells; names em dash but gives no verified cue,judge-v2,claude-haiku-5-5
+q056,50415897,2,False,Reports using Pangram AI detector with a specific 97% score,judge-v2,claude-haiku-5-5
+q056,50372640,2,False,Names obvious AI-generated headings as a concrete giveaway,judge-v2,claude-haiku-5-5
+q056,50434542,1,True,"Suspects bot from vagueness, but no concrete tell given",judge-v2,claude-haiku-5-5
+q056,50407861,1,True,Says bots are hard to spot; rant with no usable method,judge-v2,claude-haiku-5-5
+q057,50389416,2,True,Judges an AI-looking explainer site as low value and unfit for sharing,judge-v2,claude-haiku-5-5
+q057,50363674,2,True,Admits the slop-looking homepage did not stop them finding the product useful,judge-v2,claude-haiku-5-5
+q057,50382544,2,False,"First-hand: expected AI slop, then reversed on reading human-written content",judge-v2,claude-haiku-5-5
+q057,50378627,1,False,"About LLM code quality generally, not trust in a website",judge-v2,claude-haiku-5-5
+q057,50376226,2,True,Argues AI-looking UI is not proof of AI slop; design involvement matters,judge-v2,claude-haiku-5-5
+q058,50484745,1,True,Local LLM hardware costs; mentions privacy but nothing on posting or training,judge-v2,claude-haiku-5-5
+q058,50350332,1,False,Browsing and bot detection due to scraping; no view on posting,judge-v2,claude-haiku-5-5
+q058,50450460,2,True,"Argues training data won't be a constraint, with reasons (leaks, copyright, public data)",judge-v2,claude-haiku-5-5
+q058,50388177,1,False,Complains about the site's anti-AI-theft stance; no usable position,judge-v2,claude-haiku-5-5
+q059,50454534,2,True,Position with reason: AI output lacks the hard creative part,judge-v2,claude-haiku-5-5
+q059,50451390,2,True,"Position with reason: free rough releases are fine, selling them is the issue",judge-v2,claude-haiku-5-5
+q060,50448899,2,True,First-hand anecdote of AI building a hobbyist's game; rest is off-topic,judge-v2,claude-haiku-5-5
+q061,50377583,2,True,Describes a memory-hunting method and its offset-mapping obstacle,judge-v2,claude-haiku-5-5
+q061,50390163,1,True,"About the project and AI training, no revival obstacle stated",judge-v2,claude-haiku-5-5
+q061,50482605,0,False,"Piracy economics and DMCA, different subject",judge-v2,claude-haiku-5-5
+q061,50354093,1,True,"Car navigation DRM obstacle, not a game; analogous only",judge-v2,claude-haiku-5-5
+q061,50377484,2,True,Alternative decompilation port approach; notes multiplayer still basic,judge-v2,claude-haiku-5-5
+q061,50481925,0,False,"Legal fair-use case about emulators, not revival obstacles",judge-v2,claude-haiku-5-5
+q061,50384608,1,True,"N64 programming mechanics, not obstacles to reviving games",judge-v2,claude-haiku-5-5
+q061,50455093,1,True,Nostalgia about old machine; no obstacle stated,judge-v2,claude-haiku-5-5
+q061,50384241,2,True,Names lack of documentation and emulator as obstacle on old hardware,judge-v2,claude-haiku-5-5
+q062,50342316,2,True,"Describes magazine typing tools and plain listings, a period practice of making programs",judge-v2,claude-haiku-5-5
+q062,50349073,2,True,"Gives facts on BASIC quality, cost, and ROM vs RAM on home computers",judge-v2,claude-haiku-5-5
+q062,50341610,1,False,"Same article thread, but only links and game mentions, no usable content",judge-v2,claude-haiku-5-5
+q062,50339630,2,True,"Concrete mechanism: C64 BASIC 2.0 lacked labels, needed custom tooling to run",judge-v2,claude-haiku-5-5
+q063,50499438,1,True,"Claims LLMs are bad at Rust type design, but says nothing about trust",judge-v2,claude-haiku-5-5
+q063,50356513,1,True,"Formal checkers can't guarantee the spec matches; about Lean, not Rust",judge-v2,claude-haiku-5-5
+q068,50443063,1,True,"AI reading legacy code, not writing code for long-lived projects",judge-v2,claude-haiku-5-5
+q068,50416431,1,True,"Long-lived AI projects and model churn, but no claim on code suitability",judge-v2,claude-haiku-5-5
+q068,50499438,2,False,Experience that LLM code drifts and needs periodic cleanup,judge-v2,claude-haiku-5-5
+q068,50472728,2,False,"First-hand account of AI code becoming fragile, reaching for reflection",judge-v2,claude-haiku-5-5
+q068,50435677,1,True,Feature bloat and bugs in Postgres; slop mentioned only in passing,judge-v2,claude-haiku-5-5
+q068,50487549,2,True,Position on LLM code quality: review it and keep strict lints,judge-v2,claude-haiku-5-5
+q068,50454830,2,True,"Claims LLM Elixir code is good in a well-maintained codebase, with a reason",judge-v2,claude-haiku-5-5
+q069,50443995,1,True,"Mentions a Janet type library, but says nothing about how code defines type rules",judge-v2,claude-haiku-5-5
