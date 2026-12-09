@@ -4,6 +4,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
+from langfuse import get_client
 
 import anthropic
 from dotenv import load_dotenv
@@ -219,6 +220,7 @@ def run_tool(name: str, args: dict) -> str:
 
 load_dotenv(".env")
 client = anthropic.Anthropic()
+langfuse = get_client()
 
 
 def log_step(record: dict) -> None:
@@ -227,17 +229,25 @@ def log_step(record: dict) -> None:
         f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
 
-def run_agent(question: str) -> list[int]:
+def agent_loop(question: str) -> list[int]:
     messages = [{"role": "user", "content": question}]
     for step in range(1, MAX_STEPS + 1):
         started = time.perf_counter()
-        response = client.messages.create(
-            model=MODEL,
-            max_tokens=1024,
-            system=SYSTEM_PROMPT,
-            tools=TOOLS,
-            messages=messages,
-        )
+        with langfuse.start_as_current_observation(
+            as_type="span",
+            name=f"llm step {step}",
+        ) as llm_span:
+            response = client.messages.create(
+                model=MODEL,
+                max_tokens=1024,
+                system=SYSTEM_PROMPT,
+                tools=TOOLS,
+                messages=messages,
+            )
+            llm_span.update(
+                input=messages[-1]["content"],
+                output=[block.model_dump() for block in response.content],
+            )
         llm_seconds = time.perf_counter() - started
         messages.append({"role": "assistant", "content": response.content})
         record = {
@@ -264,10 +274,12 @@ def run_agent(question: str) -> list[int]:
                 print(f"step {step}: submit {len(ids)} ids")
                 return ids
             started = time.perf_counter()
-            try:
-                output = run_tool(call.name, call.input)
-            except Exception as error:
-                output = f"tool error: {error}"
+            with langfuse.start_as_current_observation(as_type="tool", name=call.name) as tool_span:
+                try:
+                    output = run_tool(call.name, call.input)
+                except Exception as error:
+                    output = f"tool error: {error}"
+                tool_span.update(input=call.input, output=output)
             record["calls"].append({
                 "tool": call.name,
                 "args": call.input,
@@ -285,6 +297,14 @@ def run_agent(question: str) -> list[int]:
     log_step({"question": question, "step": MAX_STEPS, "stop": "step_limit"})
     print(f"step limit {MAX_STEPS} reached without submit")
     return []
+
+def run_agent(question: str) -> list[int]:
+    with langfuse.start_as_current_observation(as_type="agent", name="grep-agent") as agent_span:
+        agent_span.update(input=question)
+        ids = agent_loop(question)
+        agent_span.update(output=ids)
+    langfuse.flush()
+    return ids
 
 if __name__ == "__main__":
     ids = run_agent(sys.argv[1])
