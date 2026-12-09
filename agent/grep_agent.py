@@ -229,7 +229,7 @@ def log_step(record: dict) -> None:
         f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
 
-def agent_loop(question: str) -> list[int]:
+def agent_loop(question: str, query_id: str | None = None) -> list[int]:
     messages = [{"role": "user", "content": question}]
     for step in range(1, MAX_STEPS + 1):
         started = time.perf_counter()
@@ -251,6 +251,7 @@ def agent_loop(question: str) -> list[int]:
         llm_seconds = time.perf_counter() - started
         messages.append({"role": "assistant", "content": response.content})
         record = {
+            "query_id": query_id,
             "question": question,
             "step": step,
             "input_tokens": response.usage.input_tokens,
@@ -294,14 +295,14 @@ def agent_loop(question: str) -> list[int]:
             })
         log_step(record)
         messages.append({"role": "user", "content": results})
-    log_step({"question": question, "step": MAX_STEPS, "stop": "step_limit"})
+    log_step({"query_id": query_id, "question": question, "step": MAX_STEPS, "stop": "step_limit"})
     print(f"step limit {MAX_STEPS} reached without submit")
     return []
 
-def run_agent(question: str) -> list[int]:
+def run_agent(question: str, query_id: str | None = None) -> list[int]:
     with langfuse.start_as_current_observation(as_type="agent", name="grep-agent") as agent_span:
-        agent_span.update(input=question)
-        ids = agent_loop(question)
+        agent_span.update(input=question, metadata={"query_id": query_id})
+        ids = agent_loop(question, query_id)
         agent_span.update(output=ids)
     langfuse.flush()
     return ids

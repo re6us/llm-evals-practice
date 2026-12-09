@@ -9,6 +9,7 @@ QUERIES = Path("data/queries.csv")
 QRELS = Path("data/qrels.csv")
 BASELINE_RUN = Path("data/runs/arctic_haiku_cohere.csv")
 RUN_PATH = Path("data/runs/grep_agent.csv")
+EMPTY_PATH = Path("data/runs/grep_agent_empty.txt")
 
 
 def load_queries() -> dict:
@@ -38,6 +39,17 @@ def load_run(path: Path) -> dict:
     return {qid: [cid for _, cid in sorted(items)] for qid, items in pairs.items()}
 
 
+def load_empty() -> set:
+    if not EMPTY_PATH.exists():
+        return set()
+    return set(EMPTY_PATH.read_text(encoding="utf-8").split())
+
+
+def mark_empty(query_id: str) -> None:
+    with EMPTY_PATH.open("a", encoding="utf-8") as f:
+        f.write(query_id + "\n")
+
+
 def recall_at(ids: list, relevant: set, k: int) -> float:
     if not relevant:
         return 0.0
@@ -59,15 +71,19 @@ if __name__ == "__main__":
     relevant, labeled = load_qrels()
     baseline = load_run(BASELINE_RUN)
     done = load_run(RUN_PATH)
+    empty = load_empty()
     qids = sys.argv[1:] or [qid for qid, row in queries.items() if row["type"] == "pointed"]
     for qid in qids:
-        if qid in done:
-            ids = done[qid]
+        if qid in done or qid in empty:
+            ids = done.get(qid, [])
             print(f"=== {qid}: cached")
         else:
             print(f"=== {qid}: {queries[qid]['query']}")
-            ids = run_agent(queries[qid]["query"])
-            append_run(qid, ids)
+            ids = run_agent(queries[qid]["query"], qid)
+            if ids:
+                append_run(qid, ids)
+            else:
+                mark_empty(qid)
         rel = relevant.get(qid, set())
         unlabeled = len(set(ids) - labeled.get(qid, set()))
         print(
