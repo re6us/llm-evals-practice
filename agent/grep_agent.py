@@ -24,6 +24,17 @@ DATA_DIR = Path("data/threads").resolve()
 LOG_PATH = Path("data/runs/agent_steps.jsonl")
 MAX_SUBMIT = 20
 
+def load_comment_ids() -> set[int]:
+    ids = set()
+    for path in DATA_DIR.glob("*.txt"):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            match = re.match(r"\[(\d+)\]", line)
+            if match:
+                ids.add(int(match.group(1)))
+    return ids
+
+
+COMMENT_IDS = load_comment_ids()
 
 def safe_path(name: str) -> Path:
     path = (DATA_DIR / name).resolve()
@@ -268,7 +279,25 @@ def agent_loop(question: str, query_id: str | None = None) -> list[int]:
         results = []
         for call in calls:
             if call.name == "submit":
-                ids = call.input.get("comment_ids", [])[:MAX_SUBMIT]
+                ids = list(dict.fromkeys(call.input.get("comment_ids", [])))
+                invalid = [i for i in ids if i not in COMMENT_IDS]
+                if invalid:
+                    output = (
+                        f"submit rejected: {invalid} are not comment ids, they look like thread "
+                        "file names. Submit only numbers from square brackets [comment_id]. "
+                        "To pick comments from a thread, read it with read_file. "
+                        "Nothing was submitted; call submit again."
+                    )
+                    record["calls"].append({"tool": "submit_rejected", "args": call.input, "invalid": len(invalid)})
+                    print(f"step {step}: submit rejected, {len(invalid)} invalid ids")
+                    results.append({
+                        "type": "tool_result",
+                        "tool_use_id": call.id,
+                        "content": output,
+                        "is_error": True,
+                    })
+                    continue
+                ids = ids[:MAX_SUBMIT]
                 record["calls"].append({"tool": "submit", "args": call.input})
                 record["stop"] = "submit"
                 log_step(record)
