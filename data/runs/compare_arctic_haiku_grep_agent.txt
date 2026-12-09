@@ -1,0 +1,36 @@
+grep_agent vs arctic_haiku, 69 queries, paired
+
+metric        arctic_haikugrep_agent               diff   better/worse/same  verdict
+recall@5           0.259     0.358    +0.099 ± 0.058    45 /   9 /  15      real
+precision@5        0.441     0.646    +0.206 ± 0.071    45 /   9 /  15      real
+f1@5               0.269     0.386    +0.117 ± 0.047    45 /   9 /  15      real
+recall@10          0.403     0.413    +0.010 ± 0.058    32 /  24 /  13      noise
+precision@10       0.375     0.422    +0.046 ± 0.053    32 /  24 /  13      noise
+f1@10              0.326     0.350    +0.024 ± 0.043    32 /  24 /  13      noise
+mrr                0.758     0.924    +0.166 ± 0.093    23 /   5 /  41      real
+
+biggest gains in recall@10:
+  q011  0.50 -> 1.00  (+0.50)  how much of post training is reinforcement learning these days
+  q008  0.00 -> 0.50  (+0.50)  do results from mouse studies translate to humans
+  q007  0.00 -> 0.50  (+0.50)  how reliable is ancient DNA for confirming origin myths
+  q031  0.12 -> 0.50  (+0.38)  what breaks when websites draw their own interface
+  q039  0.33 -> 0.67  (+0.33)  what did people build to track the flight shutdown
+biggest losses in recall@10:
+  q035  1.00 -> 0.00  (-1.00)  will ai companies end up taxing all software written
+  q014  0.67 -> 0.00  (-0.67)  should you tell website owners their site is infected if attackers already know
+  q020  0.50 -> 0.00  (-0.50)  how much of my index fund is in ai companies
+  q028  0.62 -> 0.25  (-0.38)  did radio emissions really cause arecibo to collapse
+  q021  0.67 -> 0.33  (-0.33)  does the s1 show what anthropic really pays for compute
+
+biggest gains in mrr:
+  q007  0.04 -> 1.00  (+0.96)  how reliable is ancient DNA for confirming origin myths
+  q008  0.04 -> 1.00  (+0.96)  do results from mouse studies translate to humans
+  q003  0.11 -> 1.00  (+0.89)  how should developers handle ssh keys they no longer need
+  q031  0.12 -> 1.00  (+0.88)  what breaks when websites draw their own interface
+  q040  0.14 -> 1.00  (+0.86)  how fast can older graphics cards run local ai
+biggest losses in mrr:
+  q035  1.00 -> 0.00  (-1.00)  will ai companies end up taxing all software written
+  q058  1.00 -> 0.20  (-0.80)  should you stop posting online if everything gets used for training
+  q012  1.00 -> 0.33  (-0.67)  do people actually read what they agree to in consent dialogs
+  q014  0.50 -> 0.00  (-0.50)  should you tell website owners their site is infected if attackers already know
+  q020  0.10 -> 0.00  (-0.10)  how much of my index fund is in ai companies

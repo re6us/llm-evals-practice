@@ -92,6 +92,13 @@ def save_run(results, run_name):
                 writer.writerow([query_id, rank, comment_id, f"{score:.4f}"])
     return path
 
+def load_run(run_name):
+    rows = {}
+    with open(RUNS / f"{run_name}.csv", "r", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            rows.setdefault(r["query_id"], []).append((int(r["rank"]), r["comment_id"], float(r["score"])))
+    return {qid: [(cid, score) for _, cid, score in sorted(items)] for qid, items in rows.items()}
+
 def chunk_texts(variant):
     with open(CHUNKS, encoding="utf-8") as f:
         texts = {r["chunk_id"]: r["text"] for r in csv.DictReader(f)}
@@ -219,21 +226,28 @@ def mean_with_ci(values):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("variant", choices=sorted(VARIANTS))
+    parser.add_argument("variant")
+    parser.add_argument("--from-run", action="store_true")
     args = parser.parse_args()
     run_name = args.variant
-    collection = VARIANTS[run_name]["collection"]
 
     queries = load_queries()
     relevant = load_relevant()
 
-    results = retrieve(queries, VARIANTS[run_name])
-    if "reranker" in VARIANTS[run_name]:
-        results = rerank(queries, results, VARIANTS[run_name], run_name)
-    run_path = save_run(results, run_name)
-    print(f"variant: {run_name} -> collection: {collection}, model: {VARIANTS[run_name]['model']}, "
-          f"sparse: {VARIANTS[run_name].get('sparse', 'none')}")
-    print(f"run saved: {run_path} ({len(results)} queries)")
+    if args.from_run:
+        results = load_run(run_name)
+        print(f"variant: {run_name} -> from saved run: {RUNS / f'{run_name}.csv'}")
+    else:
+        if run_name not in VARIANTS:
+            parser.error(f"unknown variant: {run_name}")
+        variant = VARIANTS[run_name]
+        results = retrieve(queries, variant)
+        if "reranker" in variant:
+            results = rerank(queries, results, variant, run_name)
+        run_path = save_run(results, run_name)
+        print(f"variant: {run_name} -> collection: {variant['collection']}, model: {variant['model']}, "
+              f"sparse: {variant.get('sparse', 'none')}")
+        print(f"run saved: {run_path} ({len(results)} queries)")
 
     per_query = []
     skipped = []
@@ -244,7 +258,7 @@ def main():
         if qid not in relevant:
             skipped.append(qid)
             continue
-        ranked_ids = [comment_id for comment_id, _ in results[qid]]
+        ranked_ids = [comment_id for comment_id, _ in results.get(qid, [])]
         row = {"query_id": qid, "n_relevant": len(relevant[qid]), "query": q["query"]}
         row.update(score_query(ranked_ids, relevant[qid]))
         per_query.append(row)
@@ -264,7 +278,6 @@ def main():
     for name in metric_names:
         mean, half = mean_with_ci([r[name] for r in per_query])
         print(f"{name:<14} {mean:.3f} ± {half:.3f}")
-
 
 if __name__ == "__main__":
     main()
