@@ -1,0 +1,391 @@
+================================================================================
+q014  Q: should you tell website owners their site is infected if attackers already know
+
+  --- arctic_haiku_cohere ---
+  #1 [2] [We know 15k websites are infected. how do we tell them?]
+       Attackers already know, most of these are stuff like XSS and WP which I assure you even over 15 years ago were easy to find en masse. Still remember old school SemperVideo, was a m
+       judge: Argues attackers already know, so disclosure only helps owners act
+  #2 [2] [We know 15k websites are infected. how do we tell them?]
+       Broad generalizations being made here > https://cogecog.com/the-threat-onion/ See the onion model. You are raising awareness of a vulnerable target. I can argue that you are increa
+       judge: Clear position with reasons: raising awareness increases owner risk and liability
+  #3 [2] [We know 15k websites are infected. how do we tell them?]
+       >And? They won’t be less vulnerable by not being listed, Incorrect, if you find a vulnerability and make that public, and point attackers towards them, you are making it more likel
+       judge: Reasoned position: publicizing infected sites makes them more likely attacked
+  #4 [0] [We know 15k websites are infected. how do we tell them?]
+       If it’s not asking to much from you, maybe you could link me to a comment from someone else who understands what you are getting at.
+  #5 [1] [We know 15k websites are infected. how do we tell them?]
+       I still do not know what you think the relevance of that statement is. What is the specific action you are advocating the author of TFA take that does not require addressing it at 
+  #6 [1] [We know 15k websites are infected. how do we tell them?]
+       >Charging them to detail the infection to them risks coming off as extortion to less savvy site owners Certainly a touchy subject, but in the end, the security researcher is better
+  #7 [2] [We know 15k websites are infected. how do we tell them?]
+       I appreciate that. A business I know found and cleaned a skimmer this week (Magecart iirc). They may want to know whether their site is listed.
+       judge: Practical experience of a cleaned skimmer; owners may want to know
+  #8 [1] [We know 15k websites are infected. how do we tell them?]
+       so you can scrape these domains and see if they are infected, but you cant scrape to get an email?
+  #9 [1] [We know 15k websites are infected. how do we tell them?]
+       This is a great list of things “someone” should do. Can the author of TFA do it? Why haven’t you already done it?
+  #10 [1] [We know 15k websites are infected. how do we tell them?]
+       If more than one sentence at a time is too much for your context window, you might need to pick another topic to discuss. You're out of runway with this question and you either fly
+
+  --- grep_agent ---
+  #1 [1] [One of Google's Android partners turned 1.3M set-top bo]
+       I'm working on analyzing a similar compromise of Google-certified phones and tablets, some actively sold, with Triada and other malware, but have not yet been successful at reporti
+  #2 [0] [Postgres 19 is late because so many more bugs are being]
+       I'm curious how you figure that. We can't prove 100% security, but we can assume some percentage of flaws. With better security tools, you find more issues, and drive that number c
+  #3 [0] [Rust 1.100]
+       I’m talking about things like GHSAs. You can’t issue one just by compromising a push credential to a repository, which is how most of these supply chain attacks start.
+
+================================================================================
+q007  Q: how reliable is ancient DNA for confirming origin myths
+
+  --- arctic_haiku_cohere ---
+  #1 [1] [A barbarian tribe's mythic origin story is true, ancien]
+       Yeah, this is really about the once-common claim that Germanics were the true Proto-Indo-Europeans, which they were certainly not (the ethnogenesis of anything recognizably "German
+  #2 [2] [A barbarian tribe's mythic origin story is true, ancien]
+       If "Aryan" ever referred to a specific ethno-cultural group, the best candidate is the Sintashta culture ( https://en.wikipedia.org/wiki/Sintashta_culture ), who almost certainly w
+       judge: cites paleogenetic evidence on Yamnaya and Corded Ware ancestry in Europe
+  #3 [2] [A barbarian tribe's mythic origin story is true, ancien]
+       It is indeed a bit uncomfortable that the Corded Ware-derived cultures that expanded across Central Asia into South Asia ("Indo-Aryans") originated in Central Europe, even if the p
+       judge: Notes aDNA origin of Indo-Aryans decoupled from the 'Aryan' name
+  #4 [0] [A barbarian tribe's mythic origin story is true, ancien]
+       There continue to be published studies suggesting group differences in intelligence, but the weight of studies over the last 10 years or so seems to be in the other direction. The 
+  #5 [0] [A barbarian tribe's mythic origin story is true, ancien]
+       Sorry, I don't follow really any of this, but it's becoming clear that you think I'm someone you can productively argue at about race/IQ differences, and I'm not.
+  #6 [1] [Earliest evidence of cannabis use found in ancient Sibe]
+       Willing to bet it’s very similar genetically to the stuff that grows wild everywhere in Kyrgyzstan.
+  #7 [0] [A barbarian tribe's mythic origin story is true, ancien]
+       My comment was not limited to the particular topic at hand.
+  #8 [0] [Greece has its own Pompeii: Thera buried Akrotiri in as]
+       There are some claims of deciphering some parts of the Linear A Minoan documents, which are not corroborated yet by other researchers, but which are nonetheless more plausible than
+  #9 [1] [How Long Can Life Wait?]
+       The problem is getting a DNA sequence through non-invasive imaging. We don't have technology that can do that; DNA in its natural state is incredibly tangled and wrapped around var
+  #10 [1] [Study solved a 150-year-old mystery into the identity o]
+       In cranes males are bigger than females. The study has shown that the ancient bones as big as modern cranes were from ancient females which were as big as modern males, while the a
+
+  --- grep_agent ---
+  #1 [2] [A barbarian tribe's mythic origin story is true, ancien]
+       If "Aryan" ever referred to a specific ethno-cultural group, the best candidate is the Sintashta culture ( https://en.wikipedia.org/wiki/Sintashta_culture ), who almost certainly w
+       judge: cites paleogenetic evidence on Yamnaya and Corded Ware ancestry in Europe
+  #2 [0] [Greece has its own Pompeii: Thera buried Akrotiri in as]
+       They had no defensive walls, at least not in the way we might expect, and no coinage. Still, they managed to maintain extensive trade networks, with connections reaching as far as 
+  #3 [0] [Greece has its own Pompeii: Thera buried Akrotiri in as]
+       There are some claims of deciphering some parts of the Linear A Minoan documents, which are not corroborated yet by other researchers, but which are nonetheless more plausible than
+
+================================================================================
+q008  Q: do results from mouse studies translate to humans
+
+  --- arctic_haiku_cohere ---
+  #1 [2] [Bones may release proteins that slow aging and extend l]
+       The issue is mainly with HN users not bothering to read the submissions and just writing armchair commentary on either side of the debate. The authors of this study have identified
+       judge: Mouse protein effect shown in human cells and human age-related data
+  #2 [1] [Found: A protein that drives ageing without unleashing ]
+       Which is why I stressed the human relevant merits of "in mice" research in the part of my comment you're not responding to.
+  #3 [0] [Castration extends life span, but in a surprising way, ]
+       Good news for the 21st century eunuchs on the life preferences side of humanity.
+  #4 [0] [Eli Lilly CEO pushes back on Dario Amodei's medical cla]
+       The average mammalian species is also probably what, a mouse?
+  #5 [1] [Bones may release proteins that slow aging and extend l]
+       Lovely response. I do this kind of work (recent Nature paper below) and my main concern is demonstrating that effects are first replicated in multiple genomes of mice. The Cell Met
+  #6 [1] [Bones may release proteins that slow aging and extend l]
+       > my main concern is demonstrating that effects are first replicated in multiple genomes of mice This can be done forever. For different cell types, tissues, organs, genomes, model
+  #7 [2] [Amodei Says AI Will Cure Cancer in a Decade. Doctors Ar]
+       IMO the problem now is that the human body is an extremely complex system and we only understand some aspects of it. The way we tend to make progress with drugs is to understand on
+       judge: Mechanism: incomplete biology makes animal and trial results surprise
+  #8 [1] [Castration extends life span, but in a surprising way, ]
+       Is it specifically castration? You'd think HRT for trans women would help close the age gap. Maybe in a few decades we'll know more.
+  #9 [0] [Castration extends life span, but in a surprising way, ]
+       Doctor: "So yes, the good news is we can extend your lifespan by 30yrs, the bad news is we have to remove an area of your brain that generates your will to live".
+  #10 [0] [Castration extends life span, but in a surprising way, ]
+       What do you mean it's not possible in modern society? There are men who castrate themselves.
+
+  --- grep_agent ---
+  #1 [2] [Bones may release proteins that slow aging and extend l]
+       The issue is mainly with HN users not bothering to read the submissions and just writing armchair commentary on either side of the debate. The authors of this study have identified
+       judge: Mouse protein effect shown in human cells and human age-related data
+  #2 [1] [Bones may release proteins that slow aging and extend l]
+       Lovely response. I do this kind of work (recent Nature paper below) and my main concern is demonstrating that effects are first replicated in multiple genomes of mice. The Cell Met
+  #3 [1] [Bones may release proteins that slow aging and extend l]
+       > my main concern is demonstrating that effects are first replicated in multiple genomes of mice This can be done forever. For different cell types, tissues, organs, genomes, model
+  #4 [1] [Bones may release proteins that slow aging and extend l]
+       Sure, and telomeres have function. I was pointing out that the trade-off hypothesis has been debunked. Telomeres are not modulators of longevity. KO mice data is convincing. There 
+  #5 [1] [Found: A protein that drives ageing without unleashing ]
+       Which is why I stressed the human relevant merits of "in mice" research in the part of my comment you're not responding to.
+
+================================================================================
+q058  Q: should you stop posting online if everything gets used for training
+
+  --- arctic_haiku_cohere ---
+  #1 [2] [Show HN: I recreated Papers Please but you're deciding ]
+       Gotcha! Sorry to only see this just now. I too would be hesitant to post anything of substance online since scraping anything on the internet is legal and/or easy to hide that a cl
+       judge: States hesitance to post because scraping is legal and hard to detect
+  #2 [2] [Running web sites makes me not want to]
+       I share the same sentiment. It breaks my heart because I don't want the internet to go this way, but I fear there's no cure for this. The only thing I am holding on to (like someon
+       judge: Gives a reason to keep writing: hoping writing shapes training data
+  #3 [2] [Apple is killing its Support Community forum next week]
+       It's ok, everything was ingested into model training. The ai companies save everything and give it back to us in the most accessible way possible, natural language.
+       judge: Gives a stance with reason: content already ingested, so posting is fine
+  #4 [2] [Spreading Liquid with Three.js]
+       1. There is a lot of information out there that has not been used to train llms. Hence the continued effort to acquire old books etc. 2. The cat may be out the bag, but it does not
+       judge: argues you can still share without feeding LLMs; gives options
+  #5 [1] [Show HN: Where Were We]
+       In today's world of everyone buying up all the data they can to train LLMs, the trust that any "simple little project" isn't doing that is gone. A couple of sentences saying "pictu
+  #6 [0] [GPT-6 Astra covertly underperforms on safety research]
+       It's funny, I was thinking about this with regard to severe free speech restrictions (e.g. imprisonment for politically incorrect speech, as we have in many western countries now).
+  #7 [1] [OpenAI seems to be silently re-enabling model training ]
+       "The only way out" is not encourage a company that tries to fuck you over maybe. If you're trying to find ways to still give them your money it is not a way out. That's the addicti
+  #8 [1] [Fujifilm to boost tape production 5x as AI fuels archiv]
+       Big tech is trying their best to label generated stuff as such to exclude it from the dataset, but unless the cat is put back in the bag there is no more free reliably human genera
+  #9 [1] [Geoffrey Hinton: it might turn out we were better off w]
+       Thank you for the in-depth comment. We have some points where we disagree, but also points where we're similar, and I think this has been a genuinely enjoyable discussion. I largel
+  #10 [1] [There is no posttraining data commons]
+       Stack overflow has been that kind of source but it's dying.
+
+  --- grep_agent ---
+  #1 [1] [Agentic backdoors via pretraining poisoning]
+       At the risk of sounding extremely unhinged, for a couple of months now I've been automating the production significant amounts of content for AI training runs that advise them of t
+  #2 [1] [GPT-Rosalind-6 System Card Addendum]
+       I want one regulation on AI: everything must be public. Training data, code, procedures, everything. And for that to work, a complete scrapping and overhaul of our copyright system
+  #3 [1] [uBlock Origin filter to block autoplay videos in TechCr]
+       I do the same, but with NoScript on Firefox. Unfortunately, thanks to all the AI scraping, many sites are using some sort of bot detection, wish fails unless you have JS enabled. I
+  #4 [1] [Baidu released ERNIE 5.5 Flash Base]
+       What are you talking about. This site went absolutely batshit that "muh ai com'pnies are stealing everything, punish them!" And celebrated these anti ai laws
+  #5 [2] [On Being an Engineer in 2026]
+       I don't think training sets will be a problem. All that data the big houses have is going to leak, and while things are more and more locked down, we've seen some interesting copyr
+       judge: Argues training data won't be a constraint, with reasons (leaks, copyright, public data)
+  #6 [1] [Edge0-145B: Frontier AI Capabilities on Your Own Comput]
+       I think the trajectory is more important than the snapshot in time. A year or two ago if you wanted to run things locally you were either running toy models, or somehow had a super
+
+================================================================================
+q012  Q: do people actually read what they agree to in consent dialogs
+
+  --- arctic_haiku_cohere ---
+  #1 [2] [Every Mac comes with an (undocumented) family member cl]
+       "Conspiracy talk" was an insult, and an attempt to shut down discussion, but for some reason you're not complaining about that. I'm afraid to say many people do click on "consent" 
+       judge: states most people don't read small print, with firsthand dialog experience
+  #2 [2] [I asked every TV manufacturer 17 questions about how th]
+       Also, how accessible is the EULA before your purchase of a large hardware object which you are not designed to use to read an EULA? Where's my TV EULA?
+       judge: says EULA is inaccessible before purchase, so unread by design
+  #3 [1] [New typeface using intricate designs from Shakespeare's]
+       Wow the cookies dialog is insane, hundreds of cookies and that’s including “30 Unclassified cookies … that we are in the process of classifying, together with the providers of indi
+  #4 [1] [Security Agencies Worldwide Found to Use Ad-Based Surve]
+       to read Bloomberg's article about how bad advertising tech schemes have become, you have to accept advertising cookies :/
+  #5 [1] [The SEC Should Block Anthropic's IPO to Protect the Pub]
+       The topic was the erosion of informed consent and I pointed to a very recent example of exactly that. Where's the game of madlibs there?
+  #6 [1] [AI for scientific discovery: How researchers use Claude]
+       I called out their experience and knowledge of Institutional Review Boards which govern human subjects research at universities. Embedding consent in a privacy policy would not cou
+  #7 [1] [AI for scientific discovery: How researchers use Claude]
+       Yep, exactly, this is already covered by the privacy policy. https://www.anthropic.com/legal/privacy
+  #8 [1] [Merz: Google Cloud is sovereign enough for intelligence]
+       I'm sure many websites you regularly visit do this as well. They just don't give you the option to opt-out and do not inform you.
+  #9 [0] [A Jev that can ask Opus for help gives Opus accuracy at]
+       Does the public have an incentive to read the government's mind? Or maybe it's more about capability. XKCD 1390: I mean, it's not like we could just demand to see the code that's g
+  #10 [0] [Pangram Image 1.0]
+       I think my issue is more about how the tool communicates it's result than with the tool itself. The people I speak with don't understand that this is a binary "YES/NO" for many of 
+
+  --- grep_agent ---
+  #1 [1] [Tell HN: Gemini trains on chat history, even for subscr]
+       They’ve been doing that since Gemini was released! I’m surprised it’s only trending now, I guess nobody reads the ToS and privacy policy :p
+  #2 [1] [AI for scientific discovery: How researchers use Claude]
+       I called out their experience and knowledge of Institutional Review Boards which govern human subjects research at universities. Embedding consent in a privacy policy would not cou
+  #3 [2] [Taking another shot at the cheap IP camera, part 2]
+       I recently bought an air con unit. It's a recognised (high quality) brand where I live but instead of having an IR remote it has an irritating Android app. I declined the horrible 
+       judge: First-hand: author read the permissions and privacy policy, declined, uninstalled
+  #4 [1] [Tell HN: Gemini trains on chat history, even for subscr]
+       This has an easy solution. Use Google Workspace, their private policy there promises to not using your chats for training. They don't want to alienate companies, so their privacy p
+  #5 [2] [Tell HN: Gemini trains on chat history, even for subscr]
+       This is true of all paid “Pro” type plans from all the AI companies. These plans fall under “Consumer” style plans that do not explicitly forbid training. This is inn contrast to a
+       judge: Says the training clause is bolded and plain in the ToS, findable by reading
+  #6 [1] [AI for scientific discovery: How researchers use Claude]
+       Yep, exactly, this is already covered by the privacy policy. https://www.anthropic.com/legal/privacy
+
+================================================================================
+q003  Q: how should developers handle ssh keys they no longer need
+
+  --- arctic_haiku_cohere ---
+  #1 [0] [Protecting SSH Keys with macOS Secure Enclave]
+       it’s a worthy experiment but I wouldn’t want hobbyists making life miserable for the rest of us. There’s no reason the private key needs to be stored in Secure Enclave. Your passke
+  #2 [1] [I deleted all my SSH keys]
+       I mean the secrets are backed up in bitwarden. For daily usage it lives on the local machine with a paraphrase. I tend to find security measures cumbersome when they tend to contor
+  #3 [1] [I deleted all my SSH keys]
+       Used MacBook prices are more reasonable. But I agree, if you don’t want a Mac, you can just buy a YubiKey-ish thingy.
+  #4 [1] [ChatGPT Desktop forwards your SSH agent to remote machi]
+       This is why your ssh key should be on a yubi and you should have to touch it (confirm presence) to use it. you dont even need anything special anymore to do this just ssh-keygen -t
+  #5 [1] [Protecting SSH Keys with macOS Secure Enclave]
+       I’m a bit lost and maybe something also got lost in translation. I use 1Password to store multiple ssh keys for different services. I have a very restrictive ssh config because I d
+  #6 [1] [Protecting SSH Keys with macOS Secure Enclave]
+       So the malware modifies your environment to LD_PRELOAD something into ssh-agent instead on your next login? Stuff that runs inside your own session is inherently vulnerable to malw
+  #7 [1] [Trigger.dev customer environment variables exposed]
+       Just having HSM is not good enough. You also need a process around it to keep it secure. you can also use Cloud HSM solutions.
+  #8 [0] [Protecting SSH Keys with macOS Secure Enclave]
+       Well, don't use secure enclave then, just file based private keys.
+  #9 [2] [I deleted all my SSH keys]
+       Somewhat related - but for a new hobby project where I needed to provision a VM (bringing up with opentofu and cloud init for the ssh access, pyinfra for rest of config, as a cloud
+       judge: Short-lived CA certs avoid long-lived keys needing cleanup; mechanism
+  #10 [0] [I deleted all my SSH keys]
+       Time poor mans solution - use an SSH port other than 22
+
+  --- grep_agent ---
+  #1 [2] [I deleted all my SSH keys]
+       Somewhat related - but for a new hobby project where I needed to provision a VM (bringing up with opentofu and cloud init for the ssh access, pyinfra for rest of config, as a cloud
+       judge: Short-lived CA certs avoid long-lived keys needing cleanup; mechanism
+  #2 [1] [I deleted all my SSH keys]
+       I mean the secrets are backed up in bitwarden. For daily usage it lives on the local machine with a paraphrase. I tend to find security measures cumbersome when they tend to contor
+  #3 [1] [I deleted all my SSH keys]
+       Yes you need backups. 2 is minimum. I have 5 lol. And a trezor which is backed up using shamir secret sharing in case my home burns down.
+  #4 [1] [I deleted all my SSH keys]
+       -sk keys can also be on disk, encrypted by the yubikey. Just like the TPM approach described.
+  #5 [1] [ChatGPT Desktop forwards your SSH agent to remote machi]
+       This is why your ssh key should be on a yubi and you should have to touch it (confirm presence) to use it. you dont even need anything special anymore to do this just ssh-keygen -t
+  #6 [1] [Protecting SSH Keys with macOS Secure Enclave]
+       I’m a bit lost and maybe something also got lost in translation. I use 1Password to store multiple ssh keys for different services. I have a very restrictive ssh config because I d
+  #7 [1] [I deleted all my SSH keys]
+       Sure you can. That's why OpenSSH can support 2 or more public keys per login. Typically, 2+ public key authentication is used to secure the host and the user separately. Adding a 3
+
+================================================================================
+q057  Q: does an ai generated website make you trust a product less
+
+  --- arctic_haiku_cohere ---
+  #1 [1] [Building a Multi-Agent System from Scratch: Architectur]
+       > The problem is there's no signal for the recipient that the value being delivered aligns with the intention of the human who set the prompting chain into action, right? Don’t you
+  #2 [1] [AI is destroying the trust between writers and readers]
+       > ... and that the writing signature is that of a human A good point! A free business idea: for those who have written a lot prior to the LLM-era, provide a fingerprint service to 
+  #3 [2] [North Korean hackers used fake video calls in $400M cry]
+       There was a DND episode about fake online schools run from overseas springing up to soak up US college grant money that was being given out. The schools were built well enough to f
+       judge: argues AI-made sites are no longer a reliable scam tell
+  #4 [2] [Show HN: Every satellite that passed over any place thi]
+       No, it's not deceptive to edit something to improve it. If you edit something specifically to get rid of the "giveaways" for vibe coding, as mentioned above, that's more along the 
+       judge: Argues hiding AI generation is deceptive, which bears on trust
+  #5 [1] [Fable 5.2 one-shotted my nephew's dream game]
+       Yeah that doesn't exactly stand the test of history. Look at the media explosion that happened in the late 90s and early 00s when the internet allowed anyone with an opinion to sud
+  #6 [1] [App Store 2026 in numbers: AI, pricing, abandoned apps]
+       Recognition and marketing will become key in the future if you want whatever content to get attention, maybe trusted reviews. When it become so easy to pump out whatever app, music
+  #7 [2] [In Defense of Giving a Shit]
+       > The best opportunities will always go to the people at that end of the spectrum, ignoring the inefficiencies of interviewing and resume signaling for simplicity. > AI doesn't rem
+       judge: Argues polished AI-cloned products can't signal the maker's skill
+  #8 [1] [Restaurant Delivery Payment-Skimming Campaign]
+       Recently I tried to download Blender, so I put "blender" in Google search... and the first link was some scam website pretending to be Blender, trying to make me install their malw
+  #9 [1] [The Web Is More Than Enough]
+       > AI is not automatically slop, much as you'd like to believe so. Not everyone has your same opinions.
+  #10 [1] [Pangram Image 1.0]
+       One thing I've observed is that people who use AI rarely want to hide that they're using it. With text or even images, it's sort of like a dialect. AI-generated/assisted stuff is b
+
+  --- grep_agent ---
+  #1 [2] [MCP Explained]
+       For me this one looks like someone prompted: “I want to have a cool looking explainer in form of a website and make it about hot topic”. I don’t like people pointing out AI slop bu
+       judge: Judges an AI-looking explainer site as low value and unfit for sharing
+  #2 [2] [sshole]
+       I expected let another AI slope website and instead that was a real human writing about what they found. Sure they used LLMs to find this, but they used their real fingers to write
+       judge: First-hand: expected AI slop, then reversed on reading human-written content
+  #3 [2] [Milkman – The Better Alternative to Postman]
+       In 2026, a website that hasn't been designed to match every other AI slopped up UI is a poor first impression?
+       judge: says AI-slop UI makes a poor first impression for a product
+  #4 [2] [North Korean hackers used fake video calls in $400M cry]
+       There was a DND episode about fake online schools run from overseas springing up to soak up US college grant money that was being given out. The schools were built well enough to f
+       judge: argues AI-made sites are no longer a reliable scam tell
+  #5 [2] [Toit v2.0.0]
+       Thanks! This should be on the homepage IMO instead of the AI slop (or human slop? not sure) that's there now. This looks super useful actually, I worked in embedded systems in the 
+       judge: Admits the slop-looking homepage did not stop them finding the product useful
+  #6 [1] [Replacing homepage demo media with looping HTML and CSS]
+       I am dipping my toes into doing SVG with LLM assistance and I must still be prompting it wrong. SVG is adjacent to HTML+CSS and arguably better documented, however, I find that RTF
+  #7 [2] [Milkman – The Better Alternative to Postman]
+       Using tailwind != looking like an AI slopped UI. Did you know tailwind existed before ChatGPT? You can actually be involved in the design direction rather than just accept the firs
+       judge: Argues AI-looking UI is not proof of AI slop; design involvement matters
+
+================================================================================
+q069  Q: can ordinary code define a languages type rules
+
+  --- arctic_haiku_cohere ---
+  #1 [1] [Pratt parsing is a black box]
+       I think they are essentially dependent types, I'm just coming at it from the "idiot with a laptop who hasn't read up on type theory" direction, and trying to fit everything into th
+  #2 [2] [Pratt parsing is a black box]
+       My own language doesn't try to unify both worlds (values from "type" world and values elsewhere), but my macros can be configured to happen in the type world. From a macro for the 
+       judge: Says macros in its language run normal code to produce types
+  #3 [1] [C++26 Disapproved]
+       I think we are maybe making the same point in opposite directions. I didn't mean to claim type systems/static analysis in general are not mathematically sound, but that bolting "st
+  #4 [1] [TScert: A Sound Core for TypeScript]
+       Yes and no. TypeScript's type system is duck typing, but if you type absolutely everything it does closely describe actual JavaScript behavior. You can even set rules in your tscon
+  #5 [2] [Pratt parsing is a black box]
+       Yeah zig was definitely a big inspiration - implementing type system stuff as comptime code execution gives you a bunch for free that would otherwise be pretty tricky to implement.
+       judge: Says type system implemented as comptime code in Zig, a mechanism
+  #6 [1] [Pratt parsing is a black box]
+       At least in imperative languages, a parser generator can execute arbitrary code, including side effects. There's nothing stopping that code from simply returning a data structure; 
+  #7 [1] [TScert: A Sound Core for TypeScript]
+       Can’t the type system reject code which undermines the soundness of the type system?
+  #8 [2] [Union Types and Option Types (2025)]
+       > The option type, despite being simpler than union type introduces many new concepts and requires additional knowledge that make the language more complex. That's why I do such th
+       judge: Argues option and union types can be library classes, not core language
+  #9 [1] [Why I wrote the BEAM book (2025)]
+       I think the new typing system will also help immensely. LLMs do like their nice clear error messages
+  #10 [1] [Union Types and Option Types (2025)]
+       There's no single oracle for these things, unfortunately. One common citation is "Types and Programming Languages" by Benjamin Pierce (2002), but otherwise people generally just us
+
+  --- grep_agent ---
+  #1 [2] [Pratt parsing is a black box]
+       Yeah zig was definitely a big inspiration - implementing type system stuff as comptime code execution gives you a bunch for free that would otherwise be pretty tricky to implement.
+       judge: Says type system implemented as comptime code in Zig, a mechanism
+  #2 [2] [Pratt parsing is a black box]
+       My own language doesn't try to unify both worlds (values from "type" world and values elsewhere), but my macros can be configured to happen in the type world. From a macro for the 
+       judge: Says macros in its language run normal code to produce types
+  #3 [1] [Let over Lambda–50 Years of Lisp (2008)]
+       Janet with https://github.com/CFiggers/vscode-janet-plus-plus works great. A type system library even recently appeared which has perfect integration with the IDE, without addition
+  #4 [2] [Union Types and Option Types (2025)]
+       > The option type, despite being simpler than union type introduces many new concepts and requires additional knowledge that make the language more complex. That's why I do such th
+       judge: Argues option and union types can be library classes, not core language
+  #5 [1] [A technical vision for the Haskell ecosystem]
+       > The imperative approach really is simpler to wrap one's head around I've devised a way of programming imperatively in Haskell but in a way that maintains all the benefits of the 
+
+================================================================================
+q054  Q: what makes shipping ubuntu kernel fixes complicated
+
+  --- arctic_haiku_cohere ---
+  #1 [2] [Ask HN: What in the world is taking Ubuntu so long?]
+       I suspect they, like Redhat, are including other non-critical updates in the updated kernel and who knows how many kernels they need to build/test since I know they produce custom 
+       judge: Gives mechanisms: custom cloud kernels, many builds to test, rescoring
+  #2 [2] [Ask HN: What in the world is taking Ubuntu so long?]
+       > Or only the "important" CVEs? This is why CVEs have severity ratings > And if two "important" ones come out two days Yes > running through the QA pipeline This is also why custom
+       judge: Firsthand: companies triage CVEs by exposure and skip some patches
+  #3 [1] [Ask HN: What in the world is taking Ubuntu so long?]
+       this exact scenario is why more teams are bypassing OS-level kernel patching entirely for workload
+  #4 [1] [Ask HN: What in the world is taking Ubuntu so long?]
+       This isn't a "bug in the queue," it's a severe security update that requires immediate patching. Pretty much every software vendor has a way to ship fixes for 0-day exploits. They'
+  #5 [1] [WTF Ubuntu?]
+       whatever, I switched, it's not interesting to me anymore what I need to do to receive security patches that are part of FOSS. They are just casually rent-seeking.
+  #6 [1] [Ask HN: What in the world is taking Ubuntu so long?]
+       I've always wondered what is going on with Ubuntu. Right now, after the ICC rug pull, Europe is interested in an OS not controlled by the USA. Canonical should go all-in on an oppo
+  #7 [1] [WTF Ubuntu?]
+       I think NetBSD and OpenBSD do just fine with the simple version. Or maybe they write better scripts :)
+  #8 [2] [Ask HN: What in the world is taking Ubuntu so long?]
+       > So that people can reboot their production systems two days apart? A lot of people don't reboot their systems. They build new ones, shift workloads and traffic over, and decommis
+       judge: Explains reboot and workload-migration tradeoffs in patching Ubuntu systems
+  #9 [1] [WTF Ubuntu?]
+       FYI your CVE page still shows that the kernels being distributed are vulnerable. https://ubuntu.com/security/CVE-2026-98432 (and yeah, I know this was a throwaway. oh well)
+  #10 [1] [WTF Ubuntu?]
+       Not everyone using Ubuntu is on enterprise support, right? The entire OS is open source. I've lost count of the number of times in my career when something like this has happened a
+
+  --- grep_agent ---
+  #1 [2] [Ask HN: What in the world is taking Ubuntu so long?]
+       I suspect they, like Redhat, are including other non-critical updates in the updated kernel and who knows how many kernels they need to build/test since I know they produce custom 
+       judge: Gives mechanisms: custom cloud kernels, many builds to test, rescoring
+  #2 [2] [WTF Ubuntu?]
+       E.g. Ubuntu 22.04 Linux kernel 5.15.0-203.213 was published in Canonical's proposed kernel PPA on October 26, 2026. So just enable Canonical's proposed repository, use APT pinning 
+       judge: Explains proposed PPA, pinning, and Canonical's slow promotion to stable
+  #3 [1] [Ask HN: What in the world is taking Ubuntu so long?]
+       RedHat's web site shows it as a 9.8 at https://access.redhat.com/security/cve/cve-2026-98432 . Now, there may be times when Redhat downgrades a score...say for example you have SEL
+  #4 [1] [Ask HN: What in the world is taking Ubuntu so long?]
+       I've always wondered what is going on with Ubuntu. Right now, after the ICC rug pull, Europe is interested in an OS not controlled by the USA. Canonical should go all-in on an oppo
+  #5 [2] [Ask HN: What in the world is taking Ubuntu so long?]
+       > Or only the "important" CVEs? This is why CVEs have severity ratings > And if two "important" ones come out two days Yes > running through the QA pipeline This is also why custom
+       judge: Firsthand: companies triage CVEs by exposure and skip some patches
+  #6 [2] [Ask HN: What in the world is taking Ubuntu so long?]
+       > So that people can reboot their production systems two days apart? A lot of people don't reboot their systems. They build new ones, shift workloads and traffic over, and decommis
+       judge: Explains reboot and workload-migration tradeoffs in patching Ubuntu systems
+  #7 [1] [Ask HN: What in the world is taking Ubuntu so long?]
+       I installed their -proposed pocket kernel, then some tools on my machine broke so I installed arch with gnome and it's business as usual... Back when I used arch last they didn't h
+  #8 [1] [Ask HN: What in the world is taking Ubuntu so long?]
+       This isn't a "bug in the queue," it's a severe security update that requires immediate patching. Pretty much every software vendor has a way to ship fixes for 0-day exploits. They'
+  #9 [2] [WTF Ubuntu?]
+       Yes, my postgres pods died, so everything DB related in my cluster went useless. Not something you expect from a kernel patch upgrade
+       judge: First-hand report of a kernel patch upgrade breaking services
+  #10 [1] [WTF Ubuntu?]
+       FYI your CVE page still shows that the kernels being distributed are vulnerable. https://ubuntu.com/security/CVE-2026-98432 (and yeah, I know this was a throwaway. oh well)
+

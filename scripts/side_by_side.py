@@ -25,6 +25,7 @@ def main():
     parser.add_argument("base")
     parser.add_argument("other")
     parser.add_argument("query_ids", nargs="+")
+    parser.add_argument("--top", type=int, default=SHOW_TOP)
     args = parser.parse_args()
 
     queries = {r["query_id"]: r["query"] for r in load_csv(QUERIES)}
@@ -37,7 +38,10 @@ def main():
         print(f"{qid}  Q: {queries[qid]}")
         for name in (args.base, args.other):
             print(f"\n  --- {name} ---")
-            for rank, cid in enumerate(runs[name][qid][:SHOW_TOP], start=1):
+            ranked = runs[name].get(qid, [])
+            if not ranked:
+                print("  (empty answer)")
+            for rank, cid in enumerate(ranked[:args.top], start=1):
                 chunk = chunks[cid]
                 qrel = qrels.get((qid, cid))
                 label = qrel["label"] if qrel else "?"

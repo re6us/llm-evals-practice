@@ -1,0 +1,239 @@
+================================================================================
+q075  Q: what are the most common objections to ai written code
+
+  --- arctic_haiku_cohere ---
+  #1 [?] [DeepSeek Ultrafast]
+       Nobody's missing out. AI is okay at best at mundane task or good at task you don't care for the output quality or maintanability. It tends to write much more code than needed, hand
+  #2 [?] [Astra can read and write weights to improve Qwen]
+       I have been down the thought-path of programming language design which eventually found its implementation in code generation. Not black box code generation (like what compilers of
+  #3 [?] [DeepSeek Ultrafast]
+       I know from experience that even the biggest models can't set up a good architecture. You always end up with huge amounts of duplicate code that slow down the app and make debuggin
+  #4 [?] [In Defense of Giving a Shit]
+       Was... writing code a purely mechanical act for you? For me, every single project (sometimes down to the smallest shell script) brings new insights from working directly with the c
+  #5 [?] [Postgres 19 is late because so many more bugs are being]
+       The code AI generates is fine, it's the context on a codebase that's often missing. Generating duplicate code because they didn't see that a Class already existed for the same thin
+  #6 [?] [Jonathan Blow – If AI solved coding, why is my software]
+       Programmers are still doing just fine at any organization with a brain in the leadership seat. LLMs write much worse code than humans, and you absolutely cannot just let them run a
+  #7 [?] [What should we learn now?]
+       I don't think the code written by AI is worse than what humans write. Rather, the code quality of the vast majority of people is worse than the code written by Opus 5.5 at this sta
+  #8 [?] [In Defense of Giving a Shit]
+       Yeah. But also, let’s zoom out: giant unmaintainable insta-legacy abominations are well within the capacity of humans to create - just look at the past many decades of software in 
+  #9 [?] [Jonathan Blow – If AI solved coding, why is my software]
+       LLMs can't even write code decently. The idea that they can do requirements discovery and design is laughable.
+  #10 [?] [In Defense of Giving a Shit]
+       The standard might be higher than currently practiced in many places also pre AI. From that perspective, I guess what I would want is that AI is not used as another tool to (furthe
+  #11 [?] [Scaling Git at OpenAI]
+       I have full faith in LLMs to produce code that does something (whether or not it's desired or expected). I have little faith that the engineers (or MBAs) have any clue what they're
+  #12 [?] [Oracle files to sell $20B in new stock, bonds to financ]
+       We've been heading that way for a long time before AI. AI is definitely making it worse in many cases, by lowering the bar to getting something that "works". Yes, it's very importa
+  #13 [?] [Jonathan Blow – If AI solved coding, why is my software]
+       > I know it isn't necessary because 6 months ago it became largely redundant for me to look: there wasn't enough for me to criticize. Every model, including $latest_model, makes mi
+  #14 [?] [Scaling Git at OpenAI]
+       > Anthropic wants their models to perform well because that's why you will buy it. What Anthropic wants and what happens in reality are two different things. But with code I write,
+  #15 [?] [Goldman Sachs is pulling Claude Code from its bankers a]
+       The main barrier is understanding the problem so thoroughly that you can explain it to a computer.
+  #16 [?] [Lonewolf 0.3 – A standalone XMPP server written in Rust]
+       > Some people use AI to code and care what they ship. The vast, vast majority of people using LLMs to build software don't care at all about quality. I'll grant you Torvalds, but h
+  #17 [?] [Scaling Git at OpenAI]
+       This is assuming people even read the code. I hope this practice doesn't die out, or complexity will skyrocket for no reason.
+  #18 [?] [The Web Is More Than Enough]
+       It is, and what humans were doing is irrelevant. The goal is to improve state of affairs, not to increase slopification rate.
+  #19 [?] [AI usage generates a fragile codebase]
+       > In most software, value is not solely about new features I admittedly missed the discussion about new features. Maybe you can help me circle back so that I can understand what yo
+  #20 [?] [In Defense of Giving a Shit]
+       And now we're going to get insights from somewhere else, since no one will be writing much code anymore. Just like nobody is shoeing horses, or doing wood shop in high school, or b
+
+  --- grep_agent ---
+  #1 [?] [GitHub Down Again?]
+       Their ToS only forbids projects that 'mostly consist of code' created with genAI, it says nothing of code that is reviewed through it or projects where it only makes up a small por
+  #2 [?] [KetchUp – Open-source SketchUp alternative built with R]
+       > If you have 1000s of users, how is it a "personal project" anymore? Because I offer no warranty and work on it on my personal time. What use is code nobody uses? > Also why would
+  #3 [?] [AI is forcing us to pay off 40 years of technical debt]
+       We could rephrase it like this: “AI has removed all the excuses we had not to remove technical debt” Yes, AI developed code might have vulnerabilities or bugs, but so already has y
+  #4 [?] [AI is forcing us to pay off 40 years of technical debt]
+       In a few years we'll be able to look back and compare the technical debt in code written since 2026 vs code written in the 40 years prior. We'll then have another metric to quantif
+  #5 [?] [A technical vision for the Haskell ecosystem]
+       > LLMs are terrible at Haskell type design, but they're terrible at Rust type design too, terrible at deciding when and how to use Python classes, terrible at deciding when metapro
+  #6 [?] [A technical vision for the Haskell ecosystem]
+       Yes agree it's not a good architect (and thankful as it puts a ceiling of crappy vibe coded apps and what vibe coders can do). But in languages like go-lang and python it's easier 
+  #7 [?] [AI usage generates a fragile codebase]
+       That's not the worst I can say. The clanker slopped out a shitty product that required months of fixes for the most basic things. Honestly, if we had coded it ourselves, it would b
+  #8 [?] [The Lisp curse, now coming to your ecosystem]
+       And arguably harder to read and maintain other people's software. Don't get me wrong I'm a macro fan. I've worked with some elegant codebases using metaprogramming but it's been ch
+  #9 [?] [From Linux to Wikipedia: How Volunteers Build the Inter]
+       Unfortunately one of the worst aspects of vibe coding, is it turns its practioners into liars. "I built x" is a lie. "I extracted the code from a tool that was trained on software 
+  #10 [?] [Claude Fable 5.2 and Mythos 5.2]
+       LLMs do not replace the code, they replace the coder. The coder becomes the manager, and the model becomes the coder. The code it writes is ultimately deterministic and can be test
+  #11 [?] [Postgres 19 is late because so many more bugs are being]
+       > -> more productive use of your time to develop a new feature which would be used by more people. I think there's an issue here which if feels like it takes time for management to
+  #12 [?] [Rust 1.100]
+       I was pretty explicitly talking about LLM-generated code. At the end of the day, you're either reviewing the code it outputs or you're not. If you are, I'd argue that you're going 
+  #13 [?] [Lonewolf 0.3 – A standalone XMPP server written in Rust]
+       > Point 1 is dependent on the individual and often not the case. Not really. To properly understand code you must have a mental model of what it is doing. You need that model wheth
+  #14 [?] [AI for scientific discovery: How researchers use Claude]
+       I have a reference checker tool that I have the agent use to make sure nothing is hallucinated. It very often corrects small details like dates or authors on otherwise real referen
+
+================================================================================
+q073  Q: what do people think of jensen huang overall
+
+  --- arctic_haiku_cohere ---
+  #1 [?] [Nvidia CEO Jensen Huang's letter to staff about affair]
+       People arguing his one and only job is to get the stock price up. Yet he involved his personal life which put the company at risk, and the stock dropped accordingly. So by the only
+  #2 [?] [Jensen Huang resigning effective immediately]
+       Not really, NVIDIA is the knot holding all AI in USA. So we will see AI burst accelerate. He will just retire with his 150B. His legacy is great. As for extra marital, hahaha....BG
+  #3 [?] [Nvidia is preparing to oust Jensen Huang]
+       The point made above is moot. OpenAI didn't know ChatGPT would be a big success either. We don't judge founders based on their ability to play nostradamus, but on their ability to 
+  #4 [?] [Jensen Huang resigning effective immediately]
+       Even before this saga, he was responsible for hanging consumers out to dry by destroying the consumer PC market in chase of more profit. He is gambling with the world economy. He a
+  #5 [?] [Singapore Says U.S. Not Helpful on Investigation into S]
+       If you observed him and his action, hard to negate he is not Chinese or Dems moles. He is the greatest promoter for China and Dems. In fact in China, citizens there widely recogniz
+  #6 [?] [Jensen Huang resigning effective immediately]
+       no him having affirs or multiple ones isn't necessary the problem here I mean IFF you having a "proper" image matters then it is, I don't think this is the case here. The problem h
+  #7 [?] [Nvidia's China Problem [pdf]]
+       I doubt anybody would defend him on the merit of his good character...
+  #8 [?] [Nvidia employees petition to bring back Jensen Huang]
+       F** Yes!! I was really hoping this would happen. It is illegal to fire someone for cheating on their wife. It's not illegal, and you have no idea the kind of relationship he has wi
+  #9 [?] [Jensen Huang Was the Face of the A.I. Boom Powering the]
+       This idol worship is embarrassing. Nvidia is fine. The AI industry is fine. If there is a bust it will be because of fundamentals, not this tech bro soap opera.
+  #10 [?] [Nvidia employees petition to bring back Jensen Huang]
+       Im not on a high horse. Is common sense ethics and morals. You dont shit where you eat. Especially when others have to clean it up. Why would you trust a person that easily knew th
+  #11 [?] [Nvidia CEO Jensen Huang's letter to staff about affair]
+       If you see him arguing on twitter with people, you definitely get the impression he’s retarded.
+  #12 [?] [Nvidia CEO Jensen Huang's letter to staff about affair]
+       Nothing short of having morals will satisfy people with morals. But it's people pointing out that it's bad for business that's getting most downvotes. i.e. people are just in fear 
+  #13 [?] [Nvidia CEO Jensen Huang's letter to staff about affair]
+       Oh my good god, his poor career, oh dear. His net worth is reported at $150bn. What more of a career could you ever have dreamed of? So detached from reality. You are basically say
+  #14 [?] [Nvidia is preparing to oust Jensen Huang]
+       He wasn’t a traitor to his own people back then.
+  #15 [?] [Former Nvidia CEO Huang had a relationship with a secon]
+       Different parts of the establishment want different things it not one monolith. Do you think everyone in the US establishment is okay with how he behaves with Russia and Putin.
+  #16 [?] [Former Nvidia CEO Huang had a relationship with a secon]
+       I personally have grown to agree with the opinion that this was a planned hit by the US establishment as they were not able to get Trump to move against him. They had tried to stop
+  #17 [?] [Jensen Huang resigns]
+       He has other issues as well, based on his comments.
+  #18 [?] [Nvidia CEO Jensen Huang's letter to staff about affair]
+       And here we are, 5 days later, the guy's career is over. But we were being hyperbolic, right? Would love to hear what you have to say now ...
+  #19 [?] [Commerce Dept Inquiry into Megaspeed Halted After Nvdia]
+       The story is sounding more like Nvidia knew Megaspeed was smuggling chips to China, didn't mind (illegal), and actively worked to hide it (ultra illegal). It's very hard to see a s
+  #20 [?] [Nvidia employees petition to bring back Jensen Huang]
+       My one argument is that you are treating them like normal people... They operate at a completely different level than us, are constantly away from their family's and are some of th
+
+  --- grep_agent ---
+  #1 [?] [Nvidia is preparing to oust Jensen Huang]
+       The point made above is moot. OpenAI didn't know ChatGPT would be a big success either. We don't judge founders based on their ability to play nostradamus, but on their ability to 
+  #2 [?] [Jensen Huang Was the Face of the A.I. Boom Powering the]
+       If you asked me who the "face" of the AI boom was I would have said Altman. For better or worse. Huang is selling shovels to the miners.
+  #3 [?] [Jensen's (Nvidia) Adventure]
+       It's hilarious that Ed can't even take the gift Jensen Huang has given AI skeptics and do something reasonably intelligent with it. Just a few points to highlight how Ed's hatred d
+  #4 [?] [Nvidia is preparing to oust Jensen Huang]
+       I don't remember the exact points, but several times during the conversation he dismissed analogies or ideas out of hand without rebuking any of their substance. The biggest one I 
+  #5 [?] [Nvidia allegedly engineered scarcity by funding AI star]
+       It's a good hedge on diversifying customers, but a bad hedge on exposure to fraud. I'm going to go out on a limb and say that Jensen exposed himself to too many frauds here for me 
+  #6 [?] [Commerce Dept Inquiry into Megaspeed Halted After Nvdia]
+       The story is sounding more like Nvidia knew Megaspeed was smuggling chips to China, didn't mind (illegal), and actively worked to hide it (ultra illegal). It's very hard to see a s
+  #7 [?] [I'm not convinced the AI bubble exists]
+       The hardware to do that locally would be 1/4th the cost or less of current prices if cloud AI companies did not buy up hardware they did not need to starve the market and drive pri
+  #8 [?] [Anthropic IPO]
+       China is literally banning Nvidia chips, over 600K Nvidia chips sitting collecting dust in Hong Kong warehouses due to China blocking their import. The notion that open weights hal
+  #9 [?] [Nvidia employees petition to bring back Jensen Huang]
+       Psychological research shows that high levels of self-control and conscientiousness predict both adherence to the law and commitment to monogamous agreements. Conversely, high impu
+  #10 [?] [Nvidia allegedly engineered scarcity by funding AI star]
+       You reminded me of the interview of Jensen with Dwarkesh. Dwarkesh was pushing the point of efficiency, and all that Jensen could say was "machine learning is like a cake". I was p
+  #11 [?] [Nvidia's China Problem [pdf]]
+       > Finally, per one current Megaspeed employee, Jensen visits Megaspeed-linked data centers “every few months” and “every single time” he visits, he is accompanied by representative
+  #12 [?] [Before His Ouster, Jensen Huang Belittled the Executive]
+       > Huang had once found a soup vendor in Japan, he said, with a long line of customers. He joined the line, and after a long wait, enjoyed one of the best bowls of soup he’d ever ha
+  #13 [?] [$11.4M in Nvidia hardware vanishes during shipment from]
+       Jensen's plan worked well. He set it up so nvidia customers had to buy hardware they did not need. Criminals have caught on and are grabbing it. China gets more gpus and insurance 
+  #14 [?] [DeepSeek Ultrafast]
+       This is clearly pitched at industrial clients. For people who can throw around a few million $, it's practical to either launch a specialist AI service or build a highly performant
+  #15 [?] [Nvidia's China Problem [pdf]]
+       "Analysts treat China as potential upside. We believe it’s the exact opposite. Nvidia’s China business – which the Company told investors went to zero a year ago – is now actually 
+
+================================================================================
+q070  Q: what do people complain about most in ubuntu
+
+  --- arctic_haiku_cohere ---
+  #1 [?] [WTF Ubuntu?]
+       whatever, I switched, it's not interesting to me anymore what I need to do to receive security patches that are part of FOSS. They are just casually rent-seeking.
+  #2 [?] [WTF Ubuntu?]
+       agreed what the fuck are they doing, i moved off all my homelab and pc's to debian/fedora a while back. ontop of the bullshit ads you get the terminal for paying for theire premium
+  #3 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       I've always wondered what is going on with Ubuntu. Right now, after the ICC rug pull, Europe is interested in an OS not controlled by the USA. Canonical should go all-in on an oppo
+  #4 [?] [WTF Ubuntu?]
+       IMO Three weeks is not a right balance of anything. I don't blame you personally, but taking this long is completely unacceptable. These issues are going to keep happening even mor
+  #5 [?] [WTF Ubuntu?]
+       I dunno. Maybe things have changed in the last two years.
+  #6 [?] [WTF Ubuntu?]
+       I think NetBSD and OpenBSD do just fine with the simple version. Or maybe they write better scripts :)
+  #7 [?] [WTF Ubuntu?]
+       Not everyone using Ubuntu is on enterprise support, right? The entire OS is open source. I've lost count of the number of times in my career when something like this has happened a
+  #8 [?] [WTF Ubuntu?]
+       I'm working with different distros, including Debian. The thing is that over so many years I know lots of quirks of Ubuntu that now I'll be rediscovering again in Debian. I have mo
+  #9 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       Did you pay for an Ubuntu subscription to support them?
+  #10 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       Also the "Try minikube" or whatever in the MOTD. Not certain, haven't used ubuntu in a long time
+  #11 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       What's wrong with systemd? I thought this boat had sailed
+  #12 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       They run ads in MOTD IIRC. Haven't used it in 15 years but I've stumbled on a lot of drama over the years.
+  #13 [?] [WTF Ubuntu?]
+       Because if we were talking about a real world object, nobody in their right mind would say it is the responsibility of the customer to fix a broken object rather than the manufactu
+  #14 [?] [Live-migration support in FreeBSD and bhyve coming]
+       Use Debian. Ubuntu is a clusterfuck but it's not all related to the software they use
+  #15 [?] [WTF Ubuntu?]
+       Yes, and it's only natural to pay money for it. The software is still free (speech) and incidentally also free (beer).
+  #16 [?] [LibreOffice actually works 365 days a year]
+       After 5 years of KDE, I now got Gnome on my office laptop since 3 days. I'm cursing quite a lot on it. All my hotkeys are failing, everything is in the wrong place, and the whole U
+  #17 [?] [The Ubuntu 26.04 Rust sudo is not compatible with stand]
+       In my experience every time I go to report a bug or submit a feature request on anything, I find that someone else has already done so it and a maintainer has responded with one of
+  #18 [?] [IceWM]
+       There's a reason why GNOME and KDE Plasma dropped support for X11. It's terrible on a modern desktop where you want multiple monitors, fractional scaling, and high performance hard
+  #19 [?] [Mystery of 60-Second Fluctuations in Power Grids Solved]
+       More like people were forced to use systemd and gave up due to lack of choice, along with an entire generation not old enough to know SysVinit.
+  #20 [?] [Ubuntu still has not released patch for Linux 0day RCE ]
+       And it's all jumbled up in one box without even newline formatting :( They did finally change their priority to critical though.
+
+  --- grep_agent ---
+  #1 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       I've always wondered what is going on with Ubuntu. Right now, after the ICC rug pull, Europe is interested in an OS not controlled by the USA. Canonical should go all-in on an oppo
+  #2 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       > So that people can reboot their production systems two days apart? A lot of people don't reboot their systems. They build new ones, shift workloads and traffic over, and decommis
+  #3 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       Apt-get shows you ads for Ubuntu Plus or whatever it's called
+  #4 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       Also the "Try minikube" or whatever in the MOTD. Not certain, haven't used ubuntu in a long time
+  #5 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       They run ads in MOTD IIRC. Haven't used it in 15 years but I've stumbled on a lot of drama over the years.
+  #6 [?] [WTF Ubuntu?]
+       IMO Three weeks is not a right balance of anything. I don't blame you personally, but taking this long is completely unacceptable. These issues are going to keep happening even mor
+  #7 [?] [WTF Ubuntu?]
+       agreed what the fuck are they doing, i moved off all my homelab and pc's to debian/fedora a while back. ontop of the bullshit ads you get the terminal for paying for theire premium
+  #8 [?] [WTF Ubuntu?]
+       I'm working with different distros, including Debian. The thing is that over so many years I know lots of quirks of Ubuntu that now I'll be rediscovering again in Debian. I have mo
+  #9 [?] [WTF Ubuntu?]
+       whatever, I switched, it's not interesting to me anymore what I need to do to receive security patches that are part of FOSS. They are just casually rent-seeking.
+  #10 [?] [WTF Ubuntu?]
+       Yes, my postgres pods died, so everything DB related in my cluster went useless. Not something you expect from a kernel patch upgrade
+  #11 [?] [WTF Ubuntu?]
+       Yes, and it's only natural to pay money for it. The software is still free (speech) and incidentally also free (beer).
+  #12 [?] [WTF Ubuntu?]
+       I cannot express how stable, secure and butter smooth Debian is for servers. I don't regret sticking with it for so long
+  #13 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       This isn't a "bug in the queue," it's a severe security update that requires immediate patching. Pretty much every software vendor has a way to ship fixes for 0-day exploits. They'
+  #14 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       I suspect they, like Redhat, are including other non-critical updates in the updated kernel and who knows how many kernels they need to build/test since I know they produce custom 
+  #15 [?] [The Ubuntu 26.04 Rust sudo is not compatible with stand]
+       > I dunno, all those arguments work both ways. They're both called screws as well […] When I need "screw" functionality I can plainly see what kind of interface it has just by look
+  #16 [?] [The Ubuntu 26.04 Rust sudo is not compatible with stand]
+       I have just run into another bug with 'comm', which I had in a shell script. It was reported in mid 2025, and was fixed 2 weeks ago. It's very basic — sort (including uutils sort) 
+  #17 [?] [Ubuntu still has not released patch for Linux 0day RCE ]
+       Follow up question, maybe even dumber: Why the actual F%$K haven't they been deprecated and packets using them dropped by literally every tcp/ip stack if their only function is to 
+  #18 [?] [Ubuntu still has not released patch for Linux 0day RCE ]
+       And it's all jumbled up in one box without even newline formatting :( They did finally change their priority to critical though.
+  #19 [?] [Ask HN: What in the world is taking Ubuntu so long?]
+       I am someone who believes ALL Linux distros are basically the same (with outliers like Nix) but on the other hand Ubuntu does use some things like it's own network manager that is 
+  #20 [?] [WTF Ubuntu?]
+       Not everyone using Ubuntu is on enterprise support, right? The entire OS is open source. I've lost count of the number of times in my career when something like this has happened a
+
