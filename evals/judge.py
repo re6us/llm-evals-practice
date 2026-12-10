@@ -18,8 +18,11 @@ SEED = 42
 SMOKE = "--smoke" in sys.argv
 REVIEWED_ONLY = "--reviewed-only" in sys.argv
 EXTEND = "--extend" in sys.argv
+PAIRS = sys.argv[sys.argv.index("--pairs") + 1] if "--pairs" in sys.argv else None
 
-if REVIEWED_ONLY:
+if PAIRS:
+    OUT = DATA / f"qrels-{PROMPT_VERSION}-{MODEL}-recheck.csv"
+elif REVIEWED_ONLY:
     OUT = DATA / f"qrels-{PROMPT_VERSION}-{MODEL}-sample.csv"
 elif EXTEND:
     OUT = QRELS_EXTEND
@@ -70,17 +73,14 @@ with open(POOL, "r", encoding="utf-8") as f:
     for row in csv.DictReader(f):
         candidates.setdefault(row["query_id"], []).append(row["comment_id"])
 
-if REVIEWED_ONLY:
+if REVIEWED_ONLY or PAIRS:
     keep = set()
-    with open(REVIEW, "r", encoding="utf-8") as f:
+    with open(PAIRS or REVIEW, "r", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             keep.add((row["query_id"], row["comment_id"]))
     candidates = {q: [c for c in ids if (q, c) in keep]
                   for q, ids in candidates.items()}
     candidates = {q: ids for q, ids in candidates.items() if ids}
-
-pairs = sum(len(v) for v in candidates.values())
-print(f"queries: {len(candidates)}, pairs: {pairs}")
 
 done = set()
 if EXTEND:

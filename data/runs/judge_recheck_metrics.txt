@@ -1,0 +1,40 @@
+
+=== HAIKU labels (dataset-v1.7) ===
+run                        recall@5  precision@5    recall@10 precision@10          mrr
+arctic_haiku                  0.259        0.441        0.403        0.375        0.758
+arctic_haiku_cohere           0.374        0.643        0.523        0.509        0.932
+grep_agent                    0.358        0.646        0.413        0.422        0.924
+
+grep_agent vs arctic_haiku_cohere:
+  recall@5      -0.016 ± 0.052 noise
+  precision@5   +0.003 ± 0.053 noise
+  recall@10     -0.110 ± 0.056 real
+  precision@10  -0.087 ± 0.045 real
+  mrr           -0.007 ± 0.073 noise
+
+grep_agent vs arctic_haiku:
+  recall@5      +0.099 ± 0.058 real
+  precision@5   +0.206 ± 0.071 real
+  recall@10     +0.010 ± 0.058 noise
+  precision@10  +0.046 ± 0.053 noise
+  mrr           +0.166 ± 0.093 real
+
+=== SONNET on agent's 164 pairs ===
+run                        recall@5  precision@5    recall@10 precision@10          mrr
+arctic_haiku                  0.261        0.441        0.407        0.375        0.758
+arctic_haiku_cohere           0.378        0.643        0.529        0.509        0.932
+grep_agent                    0.347        0.617        0.405        0.406        0.903
+
+grep_agent vs arctic_haiku_cohere:
+  recall@5      -0.031 ± 0.055 noise
+  precision@5   -0.026 ± 0.057 noise
+  recall@10     -0.124 ± 0.058 real
+  precision@10  -0.103 ± 0.045 real
+  mrr           -0.028 ± 0.079 noise
+
+grep_agent vs arctic_haiku:
+  recall@5      +0.086 ± 0.059 real
+  precision@5   +0.177 ± 0.070 real
+  recall@10     -0.002 ± 0.059 noise
+  precision@10  +0.030 ± 0.054 noise
+  mrr           +0.145 ± 0.097 real

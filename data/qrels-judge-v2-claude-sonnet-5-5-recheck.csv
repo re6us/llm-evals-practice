@@ -1,0 +1,165 @@
+query_id,comment_id,label,borderline,reason,prompt_version,model
+q001,50458287,0,False,Personal key-management setup; nothing about AI apps or agent risk,judge-v2,claude-sonnet-5-5
+q001,50456568,2,True,Explains consent fatigue and supply-chain compromise of approved programs using the agent,judge-v2,claude-sonnet-5-5
+q004,50402198,1,True,Anecdote about Ubuntu lag; no mechanism for why patches are slow,judge-v2,claude-sonnet-5-5
+q004,50392523,2,False,Maintainer: AI reports need triage; review cost dominates fix effort,judge-v2,claude-sonnet-5-5
+q004,50373995,0,False,Just links an apt advisory; nothing about delays,judge-v2,claude-sonnet-5-5
+q004,50381560,2,True,First-hand: management pressure on release speed cuts testing,judge-v2,claude-sonnet-5-5
+q004,50366043,1,True,Industrial software cost economics; not about patch delays,judge-v2,claude-sonnet-5-5
+q007,50405433,0,False,About Thera/Minoans; nothing on ancient DNA or origin myths,judge-v2,claude-sonnet-5-5
+q009,50368631,1,True,"Finetuning experience, but about quantization hurting, not comparison to frontier",judge-v2,claude-sonnet-5-5
+q012,50389285,1,True,"Asserts nobody reads ToS, but only in passing",judge-v2,claude-sonnet-5-5
+q012,50444811,2,True,"First-hand: declined permissions and privacy policy, uninstalled",judge-v2,claude-sonnet-5-5
+q012,50389383,1,True,"About ToS contents, not whether people read them",judge-v2,claude-sonnet-5-5
+q012,50389672,0,False,"Workspace workaround, nothing about reading consent",judge-v2,claude-sonnet-5-5
+q013,50393303,1,True,Lists malware vectors generally; never mentions ads or blocking,judge-v2,claude-sonnet-5-5
+q014,50487370,0,False,"About GHSAs and supply chain credentials, not notification",judge-v2,claude-sonnet-5-5
+q014,50347564,1,True,"Own experience reporting compromise to Google, but not about notifying owners",judge-v2,claude-sonnet-5-5
+q014,50435537,1,False,"Vulnerability market economics, not disclosure to site owners",judge-v2,claude-sonnet-5-5
+q015,50362554,1,True,"Laments lack of accountability, but no evidence punishment works",judge-v2,claude-sonnet-5-5
+q015,50403045,1,True,Assumes industry punished for bad security; no real claim,judge-v2,claude-sonnet-5-5
+q015,50388111,1,True,"Anecdote of firing for rogue WiFi, but no effect on safety",judge-v2,claude-sonnet-5-5
+q016,50345699,1,False,"About Chinese model caution, not US regulation driving adoption",judge-v2,claude-sonnet-5-5
+q018,50496710,1,False,"About AI and layoffs, not H1B/offshoring",judge-v2,claude-sonnet-5-5
+q018,50450460,1,False,AI-driven layoffs discussion; no H1B/offshoring content,judge-v2,claude-sonnet-5-5
+q019,50469433,1,True,Mostly about Zitron/Nvidia/CoreWeave; Anthropic only mentioned in passing,judge-v2,claude-sonnet-5-5
+q019,50480717,2,False,"Anthropic revenue concentrated in 5 companies, not durable",judge-v2,claude-sonnet-5-5
+q019,50451009,2,False,"Bubble pop would dry up VC-funded wrappers, thinning Anthropic ARR",judge-v2,claude-sonnet-5-5
+q023,50476355,1,True,Suggests alternative forum; no claim about usefulness,judge-v2,claude-sonnet-5-5
+q023,50462847,0,False,Off-topic remark about iMessage and ecosystem,judge-v2,claude-sonnet-5-5
+q024,50358672,1,False,Comments on clock simplicity; nothing about jailbreaking effort or worth,judge-v2,claude-sonnet-5-5
+q025,50357345,2,True,"Argues correctness is instinctual, descriptivist map-of-borders view; partly tangential to writers",judge-v2,claude-sonnet-5-5
+q026,50452357,1,True,"About sentience preparedness, not anthropomorphic description of AI",judge-v2,claude-sonnet-5-5
+q026,50455455,2,False,"Argues anthropomorphizing is silly, with thermostat analogy reasoning",judge-v2,claude-sonnet-5-5
+q026,50497883,2,False,"Observes anthropomorphic verbs/idioms in Claude's writing, concrete examples",judge-v2,claude-sonnet-5-5
+q026,50401082,2,False,"Notes Claude personifies bounty with 'wants', with examples",judge-v2,claude-sonnet-5-5
+q027,50459906,1,True,"Self-taught anecdote, but no claim about formal education",judge-v2,claude-sonnet-5-5
+q027,50459932,2,True,"Self-taught 6809 coder became 'good' programmer, successful career",judge-v2,claude-sonnet-5-5
+q028,50327599,1,True,"About Arecibo socket failure, but never addresses radio emissions claim",judge-v2,claude-sonnet-5-5
+q031,50354708,1,True,"Complains about overridden right-click, but gives no specifics",judge-v2,claude-sonnet-5-5
+q032,50449301,2,False,Argues cognitive work value drops; gives mechanism and analogy,judge-v2,claude-sonnet-5-5
+q032,50367865,2,False,"Argues LLMs shift demand toward in-house devs, first-hand healthcare example",judge-v2,claude-sonnet-5-5
+q032,50453146,1,False,About using agents for docs; nothing on jobs,judge-v2,claude-sonnet-5-5
+q032,50426089,2,True,First-hand Claude Code use for SWE role; AI will do jobs,judge-v2,claude-sonnet-5-5
+q032,50347218,2,True,"Hiring view: implementation trivial, reasoning matters; skills advice",judge-v2,claude-sonnet-5-5
+q032,50348499,2,True,"Argues IT historically created jobs, countering job-loss premise",judge-v2,claude-sonnet-5-5
+q032,50448167,2,False,"Reasoned case against job loss: token cost, security role",judge-v2,claude-sonnet-5-5
+q033,50407806,2,False,"Experiment: LLM asm quality beat -O3 Rust, 3x denser",judge-v2,claude-sonnet-5-5
+q033,50371289,2,False,Claims quality maintained with expert review; kernel commit stat,judge-v2,claude-sonnet-5-5
+q033,50499538,2,False,"First-hand: vibe-coded output had dead code, fixable by prompting",judge-v2,claude-sonnet-5-5
+q033,50364617,1,True,"Asserts new tech debt, no reason given",judge-v2,claude-sonnet-5-5
+q033,50364595,2,True,Position: AI code has bugs but so does legacy code,judge-v2,claude-sonnet-5-5
+q033,50421755,2,False,"First-hand view on quality vs speed, inconsistency, standards",judge-v2,claude-sonnet-5-5
+q033,50390565,1,False,"Product plug, claims quality focus only",judge-v2,claude-sonnet-5-5
+q034,50379101,1,True,Debates understanding vs prediction; no verifiable discovery cited,judge-v2,claude-sonnet-5-5
+q034,50341641,1,True,"Claims LLM solved millennium problem, unsupported, mostly argument",judge-v2,claude-sonnet-5-5
+q034,50485359,2,False,Argues AlphaFold improved prediction but nothing truly new,judge-v2,claude-sonnet-5-5
+q034,50348638,1,False,Rant about LLM intent; no discovery evidence,judge-v2,claude-sonnet-5-5
+q034,50356513,2,False,Explains OpenAI proofs' Lean verification gaps via autoformalization,judge-v2,claude-sonnet-5-5
+q034,50394618,1,True,Vague hearsay that OpenAI solves math with agents,judge-v2,claude-sonnet-5-5
+q037,50492449,1,True,"Mentions CrowdStrike grounding flights, but no claim about programmer quality",judge-v2,claude-sonnet-5-5
+q037,50396935,1,True,Says airline systems are ancient and poorly integrated; tangential to outage,judge-v2,claude-sonnet-5-5
+q038,50492057,1,True,"Argues outage is mundane, old systems; doesn't address attack directly",judge-v2,claude-sonnet-5-5
+q039,50496294,2,True,Describes own similar Whisper scanner build; commenter on tracker project,judge-v2,claude-sonnet-5-5
+q040,50405264,2,False,Gives concrete timings on RTX 3090 versus newer GPUs,judge-v2,claude-sonnet-5-5
+q040,50373227,2,True,First-hand: 27B on RTX 3060 12G is unbelievably slow,judge-v2,claude-sonnet-5-5
+q040,50378847,2,True,"Says Qwen 27B on P40s is slow, only for idle time",judge-v2,claude-sonnet-5-5
+q041,50464908,1,True,mentions rising hardware prices only in passing,judge-v2,claude-sonnet-5-5
+q041,50430974,2,True,"claims Nvidia deals keep GPU prices high, reasoned",judge-v2,claude-sonnet-5-5
+q041,50485478,1,False,"RAM price complaint, nothing substantive",judge-v2,claude-sonnet-5-5
+q041,50503260,1,True,quip that gaming GPUs are unaffordable,judge-v2,claude-sonnet-5-5
+q041,50387767,2,False,first-hand: capable local model on consumer 3090,judge-v2,claude-sonnet-5-5
+q041,50371455,2,False,argues hardware price spike is human-driven; Micron buybacks,judge-v2,claude-sonnet-5-5
+q041,50380152,1,True,"notes RAM/GPU prices skyrocketed, thin",judge-v2,claude-sonnet-5-5
+q041,50465280,1,True,"question about buying GPUs, no claims",judge-v2,claude-sonnet-5-5
+q041,50444402,1,True,"about inference provider pricing, not access to hardware",judge-v2,claude-sonnet-5-5
+q042,50485478,1,True,"Only laments RAM prices in passing, no upgrade impact",judge-v2,claude-sonnet-5-5
+q042,50393049,1,True,"Mentions worldwide RAM shortage, but about AI data centers",judge-v2,claude-sonnet-5-5
+q043,50407410,1,True,Says quality comparison is needed; no actual data,judge-v2,claude-sonnet-5-5
+q043,50348402,2,False,First-hand: IQ2_XXS DeepSeek 'not that bad' but less smart than full,judge-v2,claude-sonnet-5-5
+q043,50374909,2,False,"First-hand: IQ1_M DeepSeek quants held up, runnable",judge-v2,claude-sonnet-5-5
+q043,50426852,2,False,"IQ2_XS benches equal to IQ3_S, +50% speed, saves 9GB",judge-v2,claude-sonnet-5-5
+q043,50410266,1,True,"Uses IQ3_S Qwen happily, but no quality comparison",judge-v2,claude-sonnet-5-5
+q044,50350108,1,True,"Kanban for marketing tasks, not coding bots",judge-v2,claude-sonnet-5-5
+q044,50375407,2,False,"Chief-of-staff agent, beads, Remuda launcher monitors workers",judge-v2,claude-sonnet-5-5
+q044,50403791,2,True,tmux session-keeper tool saves agent sessions across reboots,judge-v2,claude-sonnet-5-5
+q044,50374298,1,False,Says no orchestration needed; little on tracking,judge-v2,claude-sonnet-5-5
+q044,50378847,1,True,Single harness handoff plans; no parallel tracking,judge-v2,claude-sonnet-5-5
+q044,50454586,1,True,"Zellij praise, nothing on agents tracking",judge-v2,claude-sonnet-5-5
+q044,50378856,2,False,Uses herdr to organize multiple projects/agents,judge-v2,claude-sonnet-5-5
+q044,50477678,0,False,Just announcement reference links,judge-v2,claude-sonnet-5-5
+q044,50436973,1,True,"Delegation pattern, not tracking multiple bots",judge-v2,claude-sonnet-5-5
+q044,50374344,1,False,Doesn't use orchestration; no tracking method,judge-v2,claude-sonnet-5-5
+q044,50478312,1,True,"Names Herdr tool only, minimal detail on tracking agents",judge-v2,claude-sonnet-5-5
+q044,50373208,2,False,"First-hand: no orchestration, just let Claude spawn agents",judge-v2,claude-sonnet-5-5
+q044,50409004,2,True,Describes tmux-based agent sessions and resume-based workflow,judge-v2,claude-sonnet-5-5
+q045,50480617,2,False,Claims massive productivity gains with reasoning and XEmacs analogy,judge-v2,claude-sonnet-5-5
+q045,50495691,1,True,"Asserts 6-10x productivity but unsupported, mostly off-topic rant",judge-v2,claude-sonnet-5-5
+q045,50482044,1,True,"Describes agent setup, no productivity claim really",judge-v2,claude-sonnet-5-5
+q045,50378250,2,False,"First-hand experience: 500k LOC app, effort decreased with AI",judge-v2,claude-sonnet-5-5
+q046,50425112,1,False,"hardware cost remark, no specific hardware named",judge-v2,claude-sonnet-5-5
+q046,50495531,2,False,"laptop runs Qwen 35B-A3B at 30 t/s, VRAM limit",judge-v2,claude-sonnet-5-5
+q046,50434001,2,False,"detailed hardware setup: Xeon servers, 5070ti, M1 Max",judge-v2,claude-sonnet-5-5
+q046,50459403,1,True,"switched to local AI, no hardware specified",judge-v2,claude-sonnet-5-5
+q046,50373227,2,False,"qwen-code on RTX 3060 12GB, 64GB RAM, slow",judge-v2,claude-sonnet-5-5
+q046,50377358,2,True,first-hand llama.cpp MoE offload on PCIe 4.0 GPU result,judge-v2,claude-sonnet-5-5
+q046,50498355,1,False,"wants Claude locally, no hardware info",judge-v2,claude-sonnet-5-5
+q046,50428996,2,True,6GB NVIDIA laptop GPU serves 0.8B; CPU alternatives,judge-v2,claude-sonnet-5-5
+q046,50431599,2,True,compares NPU specs to consumer GPU for home AI,judge-v2,claude-sonnet-5-5
+q047,50373324,2,True,First-hand: ChatGPT Pro subscription beats OpenRouter models on value,judge-v2,claude-sonnet-5-5
+q048,50500373,2,True,"Argues workplace relationships, not cheating, are the real issue; partial position",judge-v2,claude-sonnet-5-5
+q049,50503206,1,True,Nvidia financing risk and bubble exposure; nothing on Huang,judge-v2,claude-sonnet-5-5
+q050,50429348,2,False,"Cites alleged Huang relationship with suspected spy, probe halted",judge-v2,claude-sonnet-5-5
+q053,50448167,1,True,AI/security jobs talk; nothing on vulnerability finding in OSS,judge-v2,claude-sonnet-5-5
+q053,50499298,1,True,"Agent code review setup, not OSS vulnerability checking",judge-v2,claude-sonnet-5-5
+q053,50375407,0,False,"Agent workflow setup, unrelated to vulnerabilities",judge-v2,claude-sonnet-5-5
+q053,50402198,1,True,Passing mention of LLM-found CVEs and fuzzer analogy,judge-v2,claude-sonnet-5-5
+q053,50393436,2,False,First-hand: LLM found hardcoded credentials in decompiled apps,judge-v2,claude-sonnet-5-5
+q053,50443798,1,True,Mentions kernel CVE finding but mainly speculates on misuse,judge-v2,claude-sonnet-5-5
+q053,50392441,2,False,"Skeptical: LLM kernel bug claims need expert guidance, often noise",judge-v2,claude-sonnet-5-5
+q054,50429983,1,True,"About CVE scoring by RedHat, not Ubuntu kernel fix complexity",judge-v2,claude-sonnet-5-5
+q056,50420910,1,True,"asks what the tells are, names guesses only",judge-v2,claude-sonnet-5-5
+q056,50415897,2,True,cites Pangram AI detector as a method,judge-v2,claude-sonnet-5-5
+q056,50372640,2,False,names AI-style headings as a giveaway,judge-v2,claude-sonnet-5-5
+q056,50434542,1,True,"suspects bot account, gives no method",judge-v2,claude-sonnet-5-5
+q056,50407861,1,False,"rants about AI content, no spotting method",judge-v2,claude-sonnet-5-5
+q057,50389416,2,True,"Says AI-looking site wastes time, signals low value",judge-v2,claude-sonnet-5-5
+q057,50363674,1,True,Calls homepage slop but then praises product itself,judge-v2,claude-sonnet-5-5
+q057,50382544,2,True,"Expected AI slop site; human-written content preferred, enjoyed more",judge-v2,claude-sonnet-5-5
+q057,50378627,1,False,"About LLM code quality, not trust in products",judge-v2,claude-sonnet-5-5
+q057,50376226,1,True,Tailwind isn't AI look; no trust effect stated,judge-v2,claude-sonnet-5-5
+q058,50484745,0,False,"About local hardware cost, not posting online",judge-v2,claude-sonnet-5-5
+q058,50350332,1,True,"AI scraping effects on web, not whether to post",judge-v2,claude-sonnet-5-5
+q058,50450460,1,True,"Mentions training data, mostly off-topic AI futurism",judge-v2,claude-sonnet-5-5
+q058,50388177,1,False,"Comments on AI-stealing backlash, no usable content",judge-v2,claude-sonnet-5-5
+q059,50454534,1,True,"About AI game creation, not whether to release rough ones",judge-v2,claude-sonnet-5-5
+q059,50451390,2,True,Distinguishes charging for asset flips from free demos,judge-v2,claude-sonnet-5-5
+q060,50448899,1,True,Discoverability complaint; nothing on AI easing creation itself,judge-v2,claude-sonnet-5-5
+q061,50377583,1,True,Debugging tip for finding memory regions; mild obstacle relevance,judge-v2,claude-sonnet-5-5
+q061,50390163,1,True,"Comment about LLM reproducing open-source work, not obstacles",judge-v2,claude-sonnet-5-5
+q061,50482605,0,False,"Piracy and plea deal, not reviving games",judge-v2,claude-sonnet-5-5
+q061,50354093,1,True,"DRM obstacle in car nav, not games",judge-v2,claude-sonnet-5-5
+q061,50377484,1,True,"Native port via decompilation; multiplayer basic, little on obstacles",judge-v2,claude-sonnet-5-5
+q061,50481925,1,True,Legal precedent for emulator reverse engineering; tangential,judge-v2,claude-sonnet-5-5
+q061,50384608,0,False,"N64 RSP code swapping, not reviving games",judge-v2,claude-sonnet-5-5
+q061,50455093,0,False,Nostalgia about Tatung Einstein disks,judge-v2,claude-sonnet-5-5
+q061,50384241,1,True,Undocumented DSP program format and no emulator; hardware obstacle,judge-v2,claude-sonnet-5-5
+q062,50342316,2,False,"First-hand fact: magazines distributed typing tools, plain listings for C64",judge-v2,claude-sonnet-5-5
+q062,50349073,2,False,"Explains why good BASICs were rare: ROM cost, timing",judge-v2,claude-sonnet-5-5
+q062,50341610,1,True,Links and book mention; no real content on making games,judge-v2,claude-sonnet-5-5
+q062,50339630,2,False,"Concrete BASIC 2.0 limits: no labels, ST variable clash",judge-v2,claude-sonnet-5-5
+q063,50499438,1,True,"LLMs bad at Rust type design; passing mention, not trust",judge-v2,claude-sonnet-5-5
+q063,50356513,1,True,"Formal verification trust for AI proofs; Lean, not Rust",judge-v2,claude-sonnet-5-5
+q068,50443063,1,True,AI explains legacy code; not about AI-written code,judge-v2,claude-sonnet-5-5
+q068,50416431,1,True,"agent memory across model versions, not code suitability",judge-v2,claude-sonnet-5-5
+q068,50499438,2,False,LLM stays consistent in opinionated codebase; drift needs cleanup,judge-v2,claude-sonnet-5-5
+q068,50472728,2,False,first-hand fragile AI-generated codebase experience,judge-v2,claude-sonnet-5-5
+q068,50435677,2,True,AI speeds iteration but tech debt remains,judge-v2,claude-sonnet-5-5
+q068,50487549,1,True,"LLM code review and lints, not longevity",judge-v2,claude-sonnet-5-5
+q068,50454830,1,True,LLM Elixir quality good; nothing on long-term,judge-v2,claude-sonnet-5-5
+q069,50443995,2,True,"Cites a Janet type system library, a concrete example of types as ordinary code",judge-v2,claude-sonnet-5-5
+q031,50378665,1,True,"GitHub sidebar divs vs anchors; right-click broken, tangential to custom UI",judge-v2,claude-sonnet-5-5
+q031,50393223,2,True,Site overrides context menu and address bar with JS,judge-v2,claude-sonnet-5-5
+q031,50496595,1,True,"Custom context menu as security issue, not breakage",judge-v2,claude-sonnet-5-5
+q031,50424591,2,False,"Canvas-rendered app breaks copy, swipe back, context menu, slow",judge-v2,claude-sonnet-5-5
+q031,50495357,1,False,"Clipboard permission model, not custom-drawn UI breakage",judge-v2,claude-sonnet-5-5
