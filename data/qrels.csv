@@ -7078,3 +7078,60 @@ q062,50380939,1,True,"C64 freezer cartridges for game hacking; about playing gam
 q063,50455178,1,True,"Names Rust as promising for AI-written trusted code, but gives no reason",judge-v2,claude-haiku-5-5,judge,1
 q063,50448481,1,True,"On trusting AI-written code via guardrails, but nothing about Rust or languages",judge-v2,claude-haiku-5-5,judge,1
 q068,50458998,1,True,"Mentions AI-era rewrites and architecture outages, but no clear position on AI code longevity",judge-v2,claude-haiku-5-5,judge,1
+q009,50450494,2,True,"Position that small specific tools beat LLM toolbox for classification, with cost reasoning",judge-v2,claude-haiku-5-5,judge,2
+q009,50473061,2,True,Gives a reason frontier prompting is worth paying for: no manual setup,judge-v2,claude-haiku-5-5,judge,2
+q009,50449888,2,True,Describes distilling frontier outputs into a small trained model; a mechanism,judge-v2,claude-haiku-5-5,judge,2
+q009,50464082,2,False,Explains prompting wins when data gathering and training are not worth the time,judge-v2,claude-haiku-5-5,judge,2
+q009,50391558,0,True,"About cheap from-scratch training of image and text models, not prompted versus fine-tuned",judge-v2,claude-haiku-5-5,judge,0
+q009,50453804,2,True,Claims fine-tuning has high upfront cost but big savings later; thin reasoning,judge-v2,claude-haiku-5-5,judge,2
+q013,50414241,1,False,About adblocking as a homelab use case; no security content,judge-v2,claude-haiku-5-5,judge,1
+q013,50408112,2,False,Gives concrete security fact: ads and search results distribute malware and scams,judge-v2,claude-haiku-5-5,judge,2
+q013,50377726,1,True,"On ad blocking, but only a quip about framing; no usable point",judge-v2,claude-haiku-5-5,judge,1
+q015,50364753,0,True,Technical debt and exploit history; nothing on punishing people,judge-v2,claude-haiku-5-5,judge,0
+q015,50503406,0,False,"Nvidia leadership petition; different subject, no safety or punishment point",judge-v2,claude-haiku-5-5,judge,0
+q015,50502108,2,True,"Argues engineers who cause anticipable outages should be held accountable, with reasoning",judge-v2,claude-haiku-5-5,judge,2
+q017,50385721,1,True,"Mentions enterprise sales via other channels, but context is thin",judge-v2,claude-haiku-5-5,judge,1
+q017,50407324,1,True,"On weights' legal protection and openness, not on selling infrastructure",judge-v2,claude-haiku-5-5,judge,1
+q022,50499392,2,True,"Gives a mechanism: LLM API customers can switch models easily, so revenue is less sticky",judge-v2,claude-haiku-5-5,judge,2
+q025,50408986,1,True,first-hand typo complaint; on correctness but no view on strictness,judge-v2,claude-haiku-5-5,judge,1
+q025,50413190,1,True,meta-jab at the rage-bait accusation; no position or reasoning on strictness,judge-v2,claude-haiku-5-5,judge,1
+q032,50411421,1,True,"About AI use and skill, but doesn't address jobs or net help",judge-v2,claude-haiku-5-5,judge,1
+q033,50481551,1,True,acknowledges LLM code tradeoffs but gives no concrete fact or evidence,judge-v2,claude-haiku-5-5,judge,1
+q033,50346294,0,False,"discusses tech debt and migration decisions, not AI coding quality or speed",judge-v2,claude-haiku-5-5,judge,0
+q033,50400238,1,True,"argues vibe-coded tools are time-efficient, implicitly accepting rough quality; weakly on-topic",judge-v2,claude-haiku-5-5,judge,1
+q034,50367015,1,True,Unverified hype claims about AI progress; no checkable case given,judge-v2,claude-haiku-5-5,judge,1
+q040,50355351,2,True,first-hand V100 multi-card setup; notes no single-user speedup from split,judge-v2,claude-haiku-5-5,judge,2
+q041,50375203,2,True,Concrete prices for a high-end card and cloud rental; shows barriers,judge-v2,claude-haiku-5-5,judge,2
+q041,50413733,1,True,"Mentions rising RAM and laptop prices, but not business-only access",judge-v2,claude-haiku-5-5,judge,1
+q045,50376547,1,True,"first-hand complaint about AI code quality, not productivity directly",judge-v2,claude-haiku-5-5,judge,1
+q045,50433251,1,True,vague remark that most commits are fixes; no clear productivity claim,judge-v2,claude-haiku-5-5,judge,1
+q045,50412947,2,False,first-hand report of agents clearing years of tech debt in weeks,judge-v2,claude-haiku-5-5,judge,2
+q045,50463789,2,False,"first-hand report: months of fixing AI code, most PRs are repairs",judge-v2,claude-haiku-5-5,judge,2
+q045,50364724,2,False,"argues AI output needs heavy review, offsetting speed gains",judge-v2,claude-haiku-5-5,judge,2
+q046,50426702,1,True,Asks for a platform comparison; no usable hardware facts or experience,judge-v2,claude-haiku-5-5,judge,1
+q046,50347833,2,True,Reports local LLM buying pushing up used Mac Mini prices,judge-v2,claude-haiku-5-5,judge,2
+q046,50380926,2,True,Strix Halo 395+ with 192GB RAM as a hardware option; RAM cost opinion,judge-v2,claude-haiku-5-5,judge,2
+q048,50504894,1,True,"Discusses the affairs and trust, but never compares them to lying",judge-v2,claude-haiku-5-5,judge,1
+q049,50473074,1,True,"On AI boom financing, but never addresses whether losing Huang would pop the bubble",judge-v2,claude-haiku-5-5,judge,1
+q051,50471423,0,True,Garbled text; no usable claim about political use of the scandal,judge-v2,claude-haiku-5-5,judge,0
+q053,50435537,1,True,Vulnerability economics and bug supply; no AI-based checking mentioned,judge-v2,claude-haiku-5-5,judge,1
+q053,50392559,2,True,Gives a position with reason: LLM patches may create bandaid fixes,judge-v2,claude-haiku-5-5,judge,2
+q053,50390741,2,False,"Gives a reasoned view: run classic tools first, then LLM for bugs",judge-v2,claude-haiku-5-5,judge,2
+q055,50369709,1,True,"On-topic for setup fiddling, but about NixOS and macOS, not Arch",judge-v2,claude-haiku-5-5,judge,1
+q056,50396452,2,True,Gives a concrete spotting cue: a stock LLM-style phrase,judge-v2,claude-haiku-5-5,judge,2
+q057,50376514,2,False,States AI-looking docs lead to expected bugs and unreliability,judge-v2,claude-haiku-5-5,judge,2
+q057,50369475,2,True,"Mechanism for distrust of AI slop, but about art and text generally",judge-v2,claude-haiku-5-5,judge,2
+q057,50401443,2,True,Explains a reflexive distrust of AI-style output; not website-specific,judge-v2,claude-haiku-5-5,judge,2
+q057,50374651,2,False,Says AI-looking site makes them doubt the product behind it,judge-v2,claude-haiku-5-5,judge,2
+q058,50458600,1,True,Opinion that scraped public data was taken uncompensated; doesn't address posting,judge-v2,claude-haiku-5-5,judge,1
+q058,50467909,1,False,Argues scraping by AI firms is wrong; nothing on whether to stop posting,judge-v2,claude-haiku-5-5,judge,1
+q058,50452759,1,False,Notes AI trained on contributions; no guidance on whether to keep posting,judge-v2,claude-haiku-5-5,judge,1
+q061,50485347,1,True,"Describes reviving The Sims Online, but names no obstacle",judge-v2,claude-haiku-5-5,judge,1
+q061,50352505,2,False,"Concrete obstacle: BASIC too slow, needed machine-language sprite code",judge-v2,claude-haiku-5-5,judge,2
+q061,50392701,0,True,"About copyright and YouTube archiving, not reviving games",judge-v2,claude-haiku-5-5,judge,0
+q061,50393261,1,True,"Homebrew development problems, not reviving old games",judge-v2,claude-haiku-5-5,judge,1
+q061,50384824,1,True,"Lemmings port about scope and size, not an obstacle",judge-v2,claude-haiku-5-5,judge,1
+q061,50486885,1,True,"Legal status of emulators discussed, but no concrete obstacle",judge-v2,claude-haiku-5-5,judge,1
+q062,50416812,0,False,"Discusses RP2350 microcontroller font rendering, not eight-bit era game making",judge-v2,claude-haiku-5-5,judge,0
+q063,50391114,2,True,"Claims real-world evidence that Rust reduces bugs, citing Google; no AI mention",judge-v2,claude-haiku-5-5,judge,2
+q068,50346294,0,True,"Discusses tech debt and team expertise in a DuckDB migration, not AI-written code",judge-v2,claude-haiku-5-5,judge,0

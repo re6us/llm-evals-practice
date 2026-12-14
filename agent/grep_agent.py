@@ -22,7 +22,7 @@ COMMAND_TIMEOUT = 10
 
 DATA_DIR = Path("data/threads").resolve()
 
-LOG_PATH = Path("data/runs/grep_rag_agent_steps.jsonl")
+LOG_PATH = Path("data/runs/grep_rag_agent_10_steps.jsonl")
 MAX_SUBMIT = 20
 
 def load_comment_ids() -> set[int]:
@@ -231,7 +231,8 @@ How to search:
 - If grep finds more matches than one page, page with start or narrow the pattern.
 
 How to finish:
-- Call submit with the ids of relevant comments, most relevant first, at most 20.
+- Call submit with the ids of relevant comments, most relevant first. Aim for about 10 ids
+  when the archive has that many relevant comments; never more than 20.
 - Use only the numbers in square brackets, never file names.
 - If nothing in the archive answers the question, submit an empty list.
 - You have at most {MAX_STEPS} tool calls."""
