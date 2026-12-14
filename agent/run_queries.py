@@ -8,8 +8,8 @@ from agent.grep_agent import run_agent
 QUERIES = Path("data/queries.csv")
 QRELS = Path("data/qrels.csv")
 BASELINE_RUN = Path("data/runs/arctic_haiku_cohere.csv")
-RUN_PATH = Path("data/runs/grep_agent_sorted.csv")
-EMPTY_PATH = Path("data/runs/grep_agent_sorted_empty.txt")
+RUN_PATH = Path("data/runs/grep_agent.csv")
+EMPTY_PATH = Path("data/runs/grep_agent_empty.txt")
 
 
 def load_queries() -> dict:

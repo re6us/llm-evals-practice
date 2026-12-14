@@ -1,0 +1,36 @@
+grep_agent_sorted vs arctic_haiku_cohere, 69 queries, paired
+
+metric        arctic_haiku_coheregrep_agent_sorted               diff   better/worse/same  verdict
+recall@5           0.368     0.328    -0.040 ± 0.053    17 /  24 /  28      noise
+precision@5        0.643     0.614    -0.029 ± 0.051    17 /  24 /  28      noise
+f1@5               0.386     0.356    -0.030 ± 0.036    17 /  24 /  28      noise
+recall@10          0.513     0.404    -0.109 ± 0.056    16 /  36 /  17      real
+precision@10       0.509     0.436    -0.072 ± 0.042    16 /  36 /  17      real
+f1@10              0.420     0.350    -0.070 ± 0.037    16 /  36 /  17      real
+mrr                0.932     0.935    +0.003 ± 0.073     8 /   6 /  55      noise
+
+biggest gains in recall@10:
+  q014  0.67 -> 1.00  (+0.33)  should you tell website owners their site is infected if attackers already know
+  q054  0.38 -> 0.62  (+0.25)  what makes shipping ubuntu kernel fixes complicated
+  q025  0.13 -> 0.33  (+0.20)  how strictly should writers follow standard language rules
+  q024  0.40 -> 0.60  (+0.20)  is jailbreaking a car head unit worth the effort
+  q010  0.33 -> 0.50  (+0.17)  does running a model through python scripts count as natively reading weights
+biggest losses in recall@10:
+  q020  1.00 -> 0.00  (-1.00)  how much of my index fund is in ai companies
+  q035  1.00 -> 0.00  (-1.00)  will ai companies end up taxing all software written
+  q006  1.00 -> 0.50  (-0.50)  is survivorship bias behind stories of people staying sharp into their nineties
+  q007  1.00 -> 0.50  (-0.50)  how reliable is ancient DNA for confirming origin myths
+  q008  1.00 -> 0.50  (-0.50)  do results from mouse studies translate to humans
+
+biggest gains in mrr:
+  q003  0.11 -> 1.00  (+0.89)  how should developers handle ssh keys they no longer need
+  q057  0.33 -> 1.00  (+0.67)  does an ai generated website make you trust a product less
+  q049  0.33 -> 1.00  (+0.67)  could losing huang cause the ai bubble to burst
+  q069  0.50 -> 1.00  (+0.50)  can ordinary code define a languages type rules
+  q042  0.50 -> 1.00  (+0.50)  are rising memory prices making home upgrades unaffordable
+biggest losses in mrr:
+  q020  1.00 -> 0.00  (-1.00)  how much of my index fund is in ai companies
+  q035  1.00 -> 0.00  (-1.00)  will ai companies end up taxing all software written
+  q006  1.00 -> 0.25  (-0.75)  is survivorship bias behind stories of people staying sharp into their nineties
+  q034  1.00 -> 0.25  (-0.75)  is there a verifiable case of ai discovering something new
+  q004  1.00 -> 0.50  (-0.50)  why do security patches take so long to ship

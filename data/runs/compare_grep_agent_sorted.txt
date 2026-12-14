@@ -1,0 +1,36 @@
+grep_agent_sorted vs grep_agent, 69 queries, paired
+
+metric        grep_agentgrep_agent_sorted               diff   better/worse/same  verdict
+recall@5           0.352     0.328    -0.024 ± 0.036    14 /  22 /  33      noise
+precision@5        0.646     0.614    -0.032 ± 0.053    14 /  22 /  33      noise
+f1@5               0.378     0.356    -0.022 ± 0.038    14 /  22 /  33      noise
+recall@10          0.405     0.404    -0.001 ± 0.047    23 /  18 /  28      noise
+precision@10       0.422     0.436    +0.014 ± 0.038    23 /  18 /  28      noise
+f1@10              0.343     0.350    +0.007 ± 0.037    23 /  18 /  28      noise
+mrr                0.924     0.935    +0.010 ± 0.059     4 /   4 /  61      noise
+
+biggest gains in recall@10:
+  q014  0.00 -> 1.00  (+1.00)  should you tell website owners their site is infected if attackers already know
+  q049  0.14 -> 0.43  (+0.29)  could losing huang cause the ai bubble to burst
+  q010  0.25 -> 0.50  (+0.25)  does running a model through python scripts count as natively reading weights
+  q023  0.23 -> 0.46  (+0.23)  were vendor support forums actually useful
+  q025  0.13 -> 0.33  (+0.20)  how strictly should writers follow standard language rules
+biggest losses in recall@10:
+  q036  1.00 -> 0.40  (-0.60)  is there evidence ai caused the aviation outage
+  q006  1.00 -> 0.50  (-0.50)  is survivorship bias behind stories of people staying sharp into their nineties
+  q011  1.00 -> 0.50  (-0.50)  how much of post training is reinforcement learning these days
+  q069  0.50 -> 0.17  (-0.33)  can ordinary code define a languages type rules
+  q034  0.36 -> 0.09  (-0.27)  is there a verifiable case of ai discovering something new
+
+biggest gains in mrr:
+  q014  0.00 -> 1.00  (+1.00)  should you tell website owners their site is infected if attackers already know
+  q058  0.20 -> 1.00  (+0.80)  should you stop posting online if everything gets used for training
+  q049  0.25 -> 1.00  (+0.75)  could losing huang cause the ai bubble to burst
+  q012  0.33 -> 1.00  (+0.67)  do people actually read what they agree to in consent dialogs
+  q069  1.00 -> 1.00  (+0.00)  can ordinary code define a languages type rules
+biggest losses in mrr:
+  q006  1.00 -> 0.25  (-0.75)  is survivorship bias behind stories of people staying sharp into their nineties
+  q034  1.00 -> 0.25  (-0.75)  is there a verifiable case of ai discovering something new
+  q004  1.00 -> 0.50  (-0.50)  why do security patches take so long to ship
+  q031  1.00 -> 0.50  (-0.50)  what breaks when websites draw their own interface
+  q001  1.00 -> 1.00  (+0.00)  is it risky that a desktop AI app can reach my ssh agent

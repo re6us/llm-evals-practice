@@ -1,0 +1,215 @@
+================================================================================
+q036  Q: is there evidence ai caused the aviation outage
+
+  --- grep_agent ---
+  #1 [2] [All US airports are currently ground stopped]
+       1. There’s no proof yet that this is AI related 2. The idea that someone would ground all air traffic in order to disrupt Anthropic’s IPO is an absolutely wild conspiracy theory wi
+       judge: States no proof yet that the outage is AI-related
+  #2 [2] [FAA issues nationwide ground stop due to "extraordinary]
+       It's not a credible thesis, at least not given the info we have. Tier 1 cyber enemies would have done something more subtle (so as not to trigger a kinetic warfare response or a re
+       judge: States no evidence for AI cause, names rumored causes, argues against cyberattack
+  #3 [1] [All US airports are currently ground stopped]
+       This has been a horrible week for AI: Jensen resigned, Microsoft Outage, now FAA outage from new AI system. The reason is clear: all this points to the ANT ipo next week, people wa
+  #4 [2] [All US airports are currently ground stopped]
+       What a cope. Per occam's razor, the most likely cause is putting hallucinations on the critical path. But sure, peddle a conspiracy theory.
+       judge: Speculates AI hallucinations as likely cause, with a reason; no evidence
+  #5 [2] [All US airports are currently ground stopped]
+       1. There are plenty of systems in existence that haven’t been touched or maintained by AI. Including creaky old air traffic control systems. 2. Yes, it’s a wild and ridiculous theo
+       judge: Notes legacy ATC systems untouched by AI, arguing against AI cause
+  #6 [1] [All US airports are currently ground stopped]
+       1. Everything is AI related now, there are no people hidden away somewhere secretly working on technical things without AI assistance. 2. Not wild at all. People have vested intere
+  #7 [1] [All US airports are currently ground stopped]
+       Lets see that source code. I don't know how the trump admin is going to cover this one up. The source code is basically self documenting. They can't cover up the choices they made.
+  #8 [2] [FAA issues nationwide ground stop due to "extraordinary]
+       Homeland Security saying "telecommunications" outage. But nothing more at this point...
+       judge: Official cause given as telecommunications, with no AI mention
+
+  --- grep_agent_sorted ---
+  #1 [2] [FAA issues nationwide ground stop due to "extraordinary]
+       It's not a credible thesis, at least not given the info we have. Tier 1 cyber enemies would have done something more subtle (so as not to trigger a kinetic warfare response or a re
+       judge: States no evidence for AI cause, names rumored causes, argues against cyberattack
+  #2 [2] [FAA issues nationwide ground stop due to "extraordinary]
+       Homeland Security saying "telecommunications" outage. But nothing more at this point...
+       judge: Official cause given as telecommunications, with no AI mention
+  #3 [1] [FAA issues nationwide ground stop due to "extraordinary]
+       Not extraordinary, at least not given the little information we have now. Even the hyperscalers (AWS, Oracle Cloud, CloudFlare) are down about once every 5 years for as long as Mic
+  #4 [1] [FAA issues nationwide ground stop due to "extraordinary]
+       I happened to be flying on that day through the US unfortunately. I can confirm it was not an FAA or a safety issue. Many airlines were still flying. It was a nightmare, however. S
+  #5 [1] [FAA issues nationwide ground stop due to "extraordinary]
+       yeah that's what I remember too, makes sense because iirc it was a software issue for flight/passenger management rather than airborne communications
+  #6 [1] [FAA issues nationwide ground stop due to "extraordinary]
+       July 19th 2024 crowdstrike/microsoft update issue halted a bunch of (all?) flights in the US also (coincidentally 6 days after presidential assassination attempt)
+
+================================================================================
+q006  Q: is survivorship bias behind stories of people staying sharp into their nineties
+
+  --- grep_agent ---
+  #1 [2] [Found: A protein that drives ageing without unleashing ]
+       > One in particular was really sharp-minded right up to his last year at 95. imo this is not correct example. That guy just survivor who was not hit by many other health risks from
+       judge: argues the sharp 95-year-old is a survivor, not a valid example
+  #2 [2] [Found: A protein that drives ageing without unleashing ]
+       I live in a rural area and know / have known a number of people in their mid 90s who were still getting around pretty well, including climbing on their roofs to remove snow, etc. O
+       judge: First-hand observation of sharp 90s people, plus lifestyle-over-luck position
+  #3 [1] [Found: A protein that drives ageing without unleashing ]
+       Concur. A comment from age 77: the single thing I am most grateful to have retained at the same intensity it was in my youth is my curiosity.
+  #4 [1] [Found: A protein that drives ageing without unleashing ]
+       > Even if at 90 I had a body of a 20 year old, I would still have the mind of 90 year old. With all the experience, all the mistakes and presuppositions and biases. I think you're 
+
+  --- grep_agent_sorted ---
+  #1 [1] [Albert Einstein and Hannah Arendt's 1948 open letter on]
+       Time and again I'm amazed how well Einstein's opinions and predictions have aged, whether in physics or politics. Of course there's probably some survivorship bias involved, as we'
+  #2 [1] [Albert Einstein and Hannah Arendt's 1948 open letter on]
+       In keeping with your survivorship bias comment, a terrible prediction and opinion he held was that socialism was the right social system for human societies. And he thought the US 
+  #3 [1] [Gen X will outnumber Baby Boomers in US Congress]
+       You mean 1933 (Chuck Grassley, R-IA senator). BTW here's a video of him in 2026: https://www.youtube.com/watch?v=KhAZaWhJ7bw He's 93 but he's not incapacitated, unlike some other o
+  #4 [2] [Found: A protein that drives ageing without unleashing ]
+       I live in a rural area and know / have known a number of people in their mid 90s who were still getting around pretty well, including climbing on their roofs to remove snow, etc. O
+       judge: First-hand observation of sharp 90s people, plus lifestyle-over-luck position
+
+================================================================================
+q011  Q: how much of post training is reinforcement learning these days
+
+  --- grep_agent ---
+  #1 [2] [Baidu released ERNIE 5.5 Flash Base]
+       Nah, that's only one part of the post training, and it has been so since OpenAI's o1 and Deepseek-R1 in fall 2024-winter 2025. Now a good fraction of the post training (Most maybe 
+       judge: Says a good fraction of post-training is RLVR, with mechanism
+  #2 [2] [What objective is reasoning solving?]
+       RLVR is a large part of the present. I suspect weight space programming is not going to be the way models are practically optimized ever. https://x.com/NeelNanda5/status/2117375052
+       judge: states RLVR is a large part of current model optimization; no quantification
+  #3 [2] [Inkling 2 Small]
+       In their last technical report (for the original Inkling model), they mentioned 'To bootstrap post-training, we ran an initial SFT on synthetic data generated by open-weights model
+       judge: Quotes lab saying most post-training compute goes to large-scale RL
+  #4 [2] [What objective is reasoning solving?]
+       LLMs start out (after pretraining) with a naive idea that CoTs should be in English, and RLVR gradually trains that away by providing a incentive to do more reasoning in fewer toke
+       judge: RL training pressure on CoT; no share figure
+
+  --- grep_agent_sorted ---
+  #1 [2] [Inkling 2 Small]
+       In their last technical report (for the original Inkling model), they mentioned 'To bootstrap post-training, we ran an initial SFT on synthetic data generated by open-weights model
+       judge: Quotes lab saying most post-training compute goes to large-scale RL
+  #2 [2] [Baidu released ERNIE 5.5 Flash Base]
+       Nah, that's only one part of the post training, and it has been so since OpenAI's o1 and Deepseek-R1 in fall 2024-winter 2025. Now a good fraction of the post training (Most maybe 
+       judge: Says a good fraction of post-training is RLVR, with mechanism
+  #3 [1] [Claude Fable 5.2 scores 65 on Artificial Analysis, high]
+       RL is not learning from human data and it's not saturated at all, quite the opposite.
+  #4 [1] [Anthropic launches roadshow for proposed initial public]
+       I thought like you a few months ago! But it looks like decoder-only transformers are _really_ good at learning nearly anything, and current LLMs are not language only anymore... (p
+
+================================================================================
+q034  Q: is there a verifiable case of ai discovering something new
+
+  --- grep_agent ---
+  #1 [2] [Ask HN: Can anyone name anything new that AI has done?]
+       Could an AI have invented the spreadsheet in 1978 (pre-Visicalc) based only on known tasks that it would have simplified (i.e. not from a description of a spreadsheet app)? Spreads
+       judge: Claims AI has produced proofs/disproofs of decades-old open problems
+  #2 [2] [Ask HN: Can anyone name anything new that AI has done?]
+       These were unsolved problems people had tried and failed at, some for a century.
+       judge: Refers to AI solving century-old unsolved problems; vague but usable
+  #3 [2] [Egoless Mathematics in the AI Era]
+       Many of the proofs released by Open AI don’t have Lean proofs. Their system doesn’t work in Lean directly, it writes proofs in natural language first. Later, some of the proofs wer
+       judge: Fact that OpenAI proofs lack Lean verification; bears on verifiability
+  #4 [2] [Ask HN: Can anyone name anything new that AI has done?]
+       AlphaFold made no contribution to the protein folding problem. It merely made a dramatic improvement to the process of static structure prediction, which is somethign that was alre
+       judge: Argues AlphaFold was not a new contribution; a reasoned position on the question
+  #5 [1] [Ask HN: Can anyone name anything new that AI has done?]
+       The school system has failed you. Can you please go review how the scientific method works and report back with a citation as to what you think proves that it has already? On my en
+  #6 [1] [Verification Is Not Knowledge: Science needs more than ]
+       The author is wading into an age-old debate, between instrumentalism and (scientific) realism in science. Briefly, instrumentalists are happy to have accurate models, realists also
+  #7 [1] [GPT-Rosalind-6 System Card Addendum]
+       Ah yes the 'language models!!!' which still solved a milenium problem. Drugdiscovery has also a lot of physics involved btw And you said ML yourself. You do understand, that the cu
+  #8 [1] [Building a Multi-Agent System from Scratch: Architectur]
+       afaik math problems at openai are being solved like this. i heard it on noam brown dwarkesh podcast
+  #9 [0] [Last night an AI agent performed brain surgery on a mou]
+       The purpose of "LLMs" is to magically divine that intent. Else there wouldn't be "OpenAI model solves math" articles, only "Mathematician finds Lean really neat". Programming langu
+
+  --- grep_agent_sorted ---
+  #1 [1] [The Stacks Project, Formalized in Lean]
+       Axiom raises $264M, publishes this massive lean proof built with AI, and you're moaning about some AI language in their description. AI is in their domain name. What are you doing?
+  #2 [1] [OpenAI seems to be silently re-enabling model training ]
+       Honestly, after those reports came out where the original researchers working on that millennium problem, which oai solved, said their work had been used, i doubt even turning off 
+  #3 [1] [Verification Is Not Knowledge: Science needs more than ]
+       The author is wading into an age-old debate, between instrumentalism and (scientific) realism in science. Briefly, instrumentalists are happy to have accurate models, realists also
+  #4 [2] [Ask HN: Can anyone name anything new that AI has done?]
+       AlphaFold made no contribution to the protein folding problem. It merely made a dramatic improvement to the process of static structure prediction, which is somethign that was alre
+       judge: Argues AlphaFold was not a new contribution; a reasoned position on the question
+  #5 [0] [Claude Fable 5.2 scores 65 on Artificial Analysis, high]
+       A quick Wikipedia read suggests he got quarter of the award for the AI bit and has no background in bio-chemistry. His partner has the chemistry background. The biggest chunk of th
+
+================================================================================
+q014  Q: should you tell website owners their site is infected if attackers already know
+
+  --- grep_agent ---
+  #1 [1] [One of Google's Android partners turned 1.3M set-top bo]
+       I'm working on analyzing a similar compromise of Google-certified phones and tablets, some actively sold, with Triada and other malware, but have not yet been successful at reporti
+  #2 [0] [Postgres 19 is late because so many more bugs are being]
+       I'm curious how you figure that. We can't prove 100% security, but we can assume some percentage of flaws. With better security tools, you find more issues, and drive that number c
+  #3 [0] [Rust 1.100]
+       I’m talking about things like GHSAs. You can’t issue one just by compromising a push credential to a repository, which is how most of these supply chain attacks start.
+
+  --- grep_agent_sorted ---
+  #1 [2] [We know 15k websites are infected. how do we tell them?]
+       Attackers already know, most of these are stuff like XSS and WP which I assure you even over 15 years ago were easy to find en masse. Still remember old school SemperVideo, was a m
+       judge: Argues attackers already know, so disclosure only helps owners act
+  #2 [2] [We know 15k websites are infected. how do we tell them?]
+       >And? They won’t be less vulnerable by not being listed, Incorrect, if you find a vulnerability and make that public, and point attackers towards them, you are making it more likel
+       judge: Reasoned position: publicizing infected sites makes them more likely attacked
+  #3 [2] [We know 15k websites are infected. how do we tell them?]
+       Broad generalizations being made here > https://cogecog.com/the-threat-onion/ See the onion model. You are raising awareness of a vulnerable target. I can argue that you are increa
+       judge: Clear position with reasons: raising awareness increases owner risk and liability
+  #4 [1] [We know 15k websites are infected. how do we tell them?]
+       >Charging them to detail the infection to them risks coming off as extortion to less savvy site owners Certainly a touchy subject, but in the end, the security researcher is better
+  #5 [2] [We know 15k websites are infected. how do we tell them?]
+       I appreciate that. A business I know found and cleaned a skimmer this week (Magecart iirc). They may want to know whether their site is listed.
+       judge: Practical experience of a cleaned skimmer; owners may want to know
+  #6 [2] [We know 15k websites are infected. how do we tell them?]
+       Back in the day, when we followed the RFCs, we all had Abuse@domain emails that we checked. Then spammers abused them, and big companies stopped checking them. Now, even I keep my 
+       judge: Explains abuse@ contacts went unmonitored after spam, hampering notification
+  #7 [1] [We know 15k websites are infected. how do we tell them?]
+       so you can scrape these domains and see if they are infected, but you cant scrape to get an email?
+  #8 [1] [We know 15k websites are infected. how do we tell them?]
+       Yes, but that only captures the abuse email address for the domain name, and not my point about the hosting provider hosting said infected website. (Though for capturing domain nam
+  #9 [2] [We know 15k websites are infected. how do we tell them?]
+       here is a mini scriptable command to get started whois $(dig A +short $DOMAIN) | grep OrgAbuseEmail
+       judge: Concrete method to find the host's abuse contact for notifying owners
+  #10 [1] [We know 15k websites are infected. how do we tell them?]
+       This is a great list of things “someone” should do. Can the author of TFA do it? Why haven’t you already done it?
+
+================================================================================
+q049  Q: could losing huang cause the ai bubble to burst
+
+  --- grep_agent ---
+  #1 [1] [Nvidia employees petition to bring back Jensen Huang]
+       I don’t think the dust will settle so easily - the company will need to build an aggressive immune system to make their investors sure whoever succeeds him will not make a similar 
+  #2 [1] [DeepSeek Ultrafast]
+       This is clearly pitched at industrial clients. For people who can throw around a few million $, it's practical to either launch a specialist AI service or build a highly performant
+  #3 [1] [Nvidia allegedly engineered scarcity by funding AI star]
+       > Doesn't seem like it would be that much harder than gauging any other equity investments. Wouldn't non-equity financing also show up on balance sheets and SEC reports. It really 
+  #4 [2] [Jensen's (Nvidia) Adventure]
+       > Ed Zitron is now in the "I told you so" mode, and rightfully so. Ed has been calling bubble since 2023. Stocks go up. Stocks go down. If you've traded Ed's position for the past 
+       judge: Argues AI demand is real and revenue growing, bearing on bubble risk; mentions Huang's resignation
+  #5 [1] [Jensen's (Nvidia) Adventure]
+       It's hilarious that Ed can't even take the gift Jensen Huang has given AI skeptics and do something reasonably intelligent with it. Just a few points to highlight how Ed's hatred d
+  #6 [1] [Before His Ouster, Jensen Huang Belittled the Executive]
+       > Huang had once found a soup vendor in Japan, he said, with a long line of customers. He joined the line, and after a long wait, enjoyed one of the best bowls of soup he’d ever ha
+
+  --- grep_agent_sorted ---
+  #1 [2] [Nvidia CEO Jensen Huang's letter to staff about affair]
+       People arguing his one and only job is to get the stock price up. Yet he involved his personal life which put the company at risk, and the stock dropped accordingly. So by the only
+       judge: Argues one man wasn't responsible for the AI boom; relevant position with reasoning
+  #2 [0] [Jensen Huang said to have had relationship with executi]
+       Trump is a criminal, plain and simple. He cannot be trusted (as has been proven repeatedly). He does not consider past promises binding. It's not "guile and cunning", it's narcissi
+  #3 [1] [Nvidia is preparing to oust Jensen Huang]
+       The point made above is moot. OpenAI didn't know ChatGPT would be a big success either. We don't judge founders based on their ability to play nostradamus, but on their ability to 
+  #4 [2] [On Being an Engineer in 2026]
+       I agree with a lot of your conclusions if your assumptions hold true, but not necessarily with a lot of your assumptions. For example your $200/month subscription - I'm sure you've
+       judge: Gives a bubble-pop mechanism: VC funding drying up for wrappers
+  #5 [1] [The AI sell-off compared to well-known stock market cra]
+       Shiller P/E was approaching dot-com levels: https://www.multpl.com/shiller-pe I think a big bubble pop is plausible.
+  #6 [2] [Jensen's (Nvidia) Adventure]
+       > Ed Zitron is now in the "I told you so" mode, and rightfully so. Ed has been calling bubble since 2023. Stocks go up. Stocks go down. If you've traded Ed's position for the past 
+       judge: Argues AI demand is real and revenue growing, bearing on bubble risk; mentions Huang's resignation
+  #7 [1] [US tech giants' hidden AI debt swells 90% to $3.2T in 6]
+       The only question that we really need to answer is: Will people still rent these financed GPUs at a rate that pays for them in some reasonable time period? If so, there’s no doomsd
+  #8 [1] [Jensen's (Nvidia) Adventure]
+       It's hilarious that Ed can't even take the gift Jensen Huang has given AI skeptics and do something reasonably intelligent with it. Just a few points to highlight how Ed's hatred d
+
