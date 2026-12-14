@@ -8,6 +8,7 @@ from langfuse import get_client
 
 import anthropic
 from dotenv import load_dotenv
+from agent.search_tool import search_comments
 
 
 MODEL = "claude-haiku-5-5"
@@ -21,7 +22,7 @@ COMMAND_TIMEOUT = 10
 
 DATA_DIR = Path("data/threads").resolve()
 
-LOG_PATH = Path("data/runs/agent_steps.jsonl")
+LOG_PATH = Path("data/runs/grep_rag_agent_steps.jsonl")
 MAX_SUBMIT = 20
 
 def load_comment_ids() -> set[int]:
@@ -177,6 +178,22 @@ TOOLS = [
         },
     },
     {
+        "name": "search_comments",
+        "description": (
+            "Search all comments by meaning (vector search + reranker), not by exact words: "
+            "finds comments that discuss the idea even when they use different words. "
+            "Returns the top 10 as 'file [comment_id] score=... snippet', most relevant first. "
+            "Score is 0-1; below about 0.3 is usually off-topic."
+        ),
+        "input_schema": {
+            "type": "object",
+            "properties": {
+                "query": {"type": "string", "description": "A plain-language question or statement."},
+            },
+            "required": ["query"],
+        },
+    },
+    {
         "name": "submit",
         "description": (
             "Finish the search and submit relevant comment ids, most relevant first. "
@@ -226,8 +243,9 @@ def run_tool(name: str, args: dict) -> str:
         return tool_read_file(args["name"], args.get("start", 1))
     if name == "grep":
         return tool_grep(args["pattern"], args.get("start", 1))
+    if name == "search_comments":
+        return search_comments(args["query"])
     return f"unknown tool: {name}"
-
 
 load_dotenv(".env")
 client = anthropic.Anthropic()
