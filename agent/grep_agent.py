@@ -21,7 +21,7 @@ COMMAND_TIMEOUT = 10
 
 DATA_DIR = Path("data/threads").resolve()
 
-LOG_PATH = Path("data/runs/agent_steps.jsonl")
+LOG_PATH = Path("data/runs/grep_agent_sorted_steps.jsonl")
 MAX_SUBMIT = 20
 
 def load_comment_ids() -> set[int]:
@@ -96,6 +96,20 @@ def window(body: str, pattern: str) -> str:
     suffix = " ..." if end < len(body) else ""
     return prefix + body[start:end] + suffix
 
+def sort_by_thread(lines: list[str]) -> list[str]:
+    groups = {}
+    for line in lines:
+        file = line.split(":", 1)[0]
+        groups.setdefault(file, []).append(line)
+
+    def rank(file: str) -> tuple[bool, int]:
+        group = groups[file]
+        in_title = any(line.split(":", 1)[1].startswith("# Title:") for line in group)
+        return (not in_title, -len(group))
+
+    ordered = sorted(groups, key=rank)
+    return [line for file in ordered for line in groups[file]]
+
 def tool_grep(pattern: str, start: int = 1) -> str:
     result = subprocess.run(
         ["grep", "-r", "-i", "-E", "-e", pattern, "."],
@@ -108,7 +122,7 @@ def tool_grep(pattern: str, start: int = 1) -> str:
         return f"grep: no matches for {pattern!r}"
     if result.returncode != 0:
         return f"grep error: {result.stderr.strip()}"
-    lines = result.stdout.splitlines()
+    lines = sort_by_thread(result.stdout.splitlines())
     files = {line.split(":", 1)[0] for line in lines}
     first = max(start, 1) - 1
     chunk = lines[first:first + MAX_MATCHES]
@@ -126,7 +140,10 @@ def tool_grep(pattern: str, start: int = 1) -> str:
         else:
             shown.append(f"{file} {window(text, pattern)}")
     last = first + len(chunk)
-    header = f"{len(lines)} matching lines in {len(files)} files; showing {first + 1}-{last}"
+    header = (
+        f"{len(lines)} matching lines in {len(files)} files, sorted: title matches first, "
+        f"then threads with most matches; showing {first + 1}-{last}"
+    )
     if last < len(lines):
         header += f"; call grep with start={last + 1} for more, or use a narrower pattern"
     return cut(header + "\n" + "\n".join(shown))
