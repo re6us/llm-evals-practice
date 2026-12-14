@@ -1,0 +1,36 @@
+grep_rag_agent_10 vs arctic_haiku_cohere, 69 queries, paired
+
+metric        arctic_haiku_coheregrep_rag_agent_10               diff   better/worse/same  verdict
+recall@5           0.360     0.377    +0.017 ± 0.047    24 /   9 /  36      noise
+precision@5        0.643     0.710    +0.067 ± 0.046    24 /   9 /  36      real
+f1@5               0.378     0.408    +0.030 ± 0.029    24 /   9 /  36      real
+recall@10          0.502     0.494    -0.008 ± 0.049    22 /  21 /  26      noise
+precision@10       0.509     0.542    +0.033 ± 0.038    22 /  21 /  26      noise
+f1@10              0.412     0.429    +0.017 ± 0.030    22 /  21 /  26      noise
+mrr                0.932     0.949    +0.018 ± 0.064     8 /   4 /  57      noise
+
+biggest gains in recall@10:
+  q030  0.33 -> 0.67  (+0.33)  can claude make interface prototypes without a design tool
+  q014  0.67 -> 1.00  (+0.33)  should you tell website owners their site is infected if attackers already know
+  q055  0.75 -> 1.00  (+0.25)  does using arch mean constantly fiddling with your computer
+  q054  0.38 -> 0.62  (+0.25)  what makes shipping ubuntu kernel fixes complicated
+  q009  0.18 -> 0.41  (+0.24)  do prompted frontier models beat fine tuned smaller ones
+biggest losses in recall@10:
+  q020  1.00 -> 0.00  (-1.00)  how much of my index fund is in ai companies
+  q035  1.00 -> 0.00  (-1.00)  will ai companies end up taxing all software written
+  q049  0.57 -> 0.29  (-0.29)  could losing huang cause the ai bubble to burst
+  q012  0.50 -> 0.25  (-0.25)  do people actually read what they agree to in consent dialogs
+  q028  0.50 -> 0.38  (-0.12)  did radio emissions really cause arecibo to collapse
+
+biggest gains in mrr:
+  q003  0.11 -> 1.00  (+0.89)  how should developers handle ssh keys they no longer need
+  q057  0.33 -> 1.00  (+0.67)  does an ai generated website make you trust a product less
+  q069  0.50 -> 1.00  (+0.50)  can ordinary code define a languages type rules
+  q042  0.50 -> 1.00  (+0.50)  are rising memory prices making home upgrades unaffordable
+  q039  0.50 -> 1.00  (+0.50)  what did people build to track the flight shutdown
+biggest losses in mrr:
+  q020  1.00 -> 0.00  (-1.00)  how much of my index fund is in ai companies
+  q035  1.00 -> 0.00  (-1.00)  will ai companies end up taxing all software written
+  q004  1.00 -> 0.50  (-0.50)  why do security patches take so long to ship
+  q024  1.00 -> 0.50  (-0.50)  is jailbreaking a car head unit worth the effort
+  q001  1.00 -> 1.00  (+0.00)  is it risky that a desktop AI app can reach my ssh agent

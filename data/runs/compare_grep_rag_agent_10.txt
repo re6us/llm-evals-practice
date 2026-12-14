@@ -1,0 +1,36 @@
+grep_rag_agent_10 vs grep_rag_agent, 69 queries, paired
+
+metric        grep_rag_agentgrep_rag_agent_10               diff   better/worse/same  verdict
+recall@5           0.366     0.377    +0.011 ± 0.017    13 /   8 /  48      noise
+precision@5        0.690     0.710    +0.020 ± 0.033    13 /   8 /  48      noise
+f1@5               0.395     0.408    +0.013 ± 0.020    13 /   8 /  48      noise
+recall@10          0.471     0.494    +0.023 ± 0.023    24 /  16 /  29      real
+precision@10       0.525     0.542    +0.017 ± 0.024    24 /  16 /  29      noise
+f1@10              0.411     0.429    +0.018 ± 0.020    24 /  16 /  29      noise
+mrr                0.942     0.949    +0.007 ± 0.038     4 /   3 /  62      noise
+
+biggest gains in recall@10:
+  q067  0.20 -> 0.60  (+0.40)  is lisp easier to learn than haskell
+  q015  0.43 -> 0.71  (+0.29)  does punishing whoever made the security mistake make systems safer
+  q055  0.75 -> 1.00  (+0.25)  does using arch mean constantly fiddling with your computer
+  q036  0.80 -> 1.00  (+0.20)  is there evidence ai caused the aviation outage
+  q009  0.24 -> 0.41  (+0.18)  do prompted frontier models beat fine tuned smaller ones
+biggest losses in recall@10:
+  q038  0.62 -> 0.46  (-0.15)  could the aviation outage have been a deliberate attack
+  q049  0.43 -> 0.29  (-0.14)  could losing huang cause the ai bubble to burst
+  q027  0.56 -> 0.44  (-0.11)  can you be good at programming without formal cs education
+  q043  0.56 -> 0.44  (-0.11)  how much does heavy quantization hurt model quality
+  q030  0.78 -> 0.67  (-0.11)  can claude make interface prototypes without a design tool
+
+biggest gains in mrr:
+  q065  0.50 -> 1.00  (+0.50)  will faster rust compilation reach the official toolchain
+  q061  0.50 -> 1.00  (+0.50)  what obstacles come up when reviving old games
+  q012  0.50 -> 1.00  (+0.50)  do people actually read what they agree to in consent dialogs
+  q008  0.50 -> 1.00  (+0.50)  do results from mouse studies translate to humans
+  q069  1.00 -> 1.00  (+0.00)  can ordinary code define a languages type rules
+biggest losses in mrr:
+  q004  1.00 -> 0.50  (-0.50)  why do security patches take so long to ship
+  q024  1.00 -> 0.50  (-0.50)  is jailbreaking a car head unit worth the effort
+  q049  1.00 -> 0.50  (-0.50)  could losing huang cause the ai bubble to burst
+  q001  1.00 -> 1.00  (+0.00)  is it risky that a desktop AI app can reach my ssh agent
+  q002  1.00 -> 1.00  (+0.00)  is DNSSEC worth deploying in practice

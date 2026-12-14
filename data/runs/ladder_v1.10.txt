@@ -1,0 +1,208 @@
+variant: baseline -> collection: comments_baseline, model: BAAI/bge-small-en-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/baseline.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/baseline_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.220 ± 0.060
+precision@5    0.368 ± 0.061
+f1@5           0.219 ± 0.042
+recall@10      0.296 ± 0.063
+precision@10   0.290 ± 0.049
+f1@10          0.237 ± 0.038
+mrr            0.747 ± 0.083
+variant: ctx -> collection: comments_ctx, model: BAAI/bge-small-en-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/ctx.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/ctx_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.204 ± 0.055
+precision@5    0.365 ± 0.063
+f1@5           0.211 ± 0.040
+recall@10      0.331 ± 0.067
+precision@10   0.316 ± 0.052
+f1@10          0.260 ± 0.038
+mrr            0.703 ± 0.091
+variant: noquote -> collection: comments_noquote, model: BAAI/bge-small-en-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/noquote.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/noquote_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.221 ± 0.060
+precision@5    0.371 ± 0.061
+f1@5           0.219 ± 0.041
+recall@10      0.290 ± 0.063
+precision@10   0.286 ± 0.049
+f1@10          0.233 ± 0.040
+mrr            0.728 ± 0.084
+variant: parent -> collection: comments_parent, model: BAAI/bge-small-en-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/parent.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/parent_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.219 ± 0.061
+precision@5    0.357 ± 0.060
+f1@5           0.216 ± 0.042
+recall@10      0.299 ± 0.064
+precision@10   0.284 ± 0.043
+f1@10          0.239 ± 0.039
+mrr            0.674 ± 0.080
+variant: bge_base -> collection: comments_bge_base, model: BAAI/bge-base-en-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/bge_base.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/bge_base_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.224 ± 0.060
+precision@5    0.371 ± 0.062
+f1@5           0.221 ± 0.041
+recall@10      0.314 ± 0.064
+precision@10   0.293 ± 0.042
+f1@10          0.242 ± 0.032
+mrr            0.674 ± 0.083
+variant: arctic_m -> collection: comments_arctic_m, model: Snowflake/snowflake-arctic-embed-m-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/arctic_m.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/arctic_m_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.263 ± 0.068
+precision@5    0.429 ± 0.070
+f1@5           0.258 ± 0.049
+recall@10      0.337 ± 0.067
+precision@10   0.330 ± 0.054
+f1@10          0.267 ± 0.041
+mrr            0.673 ± 0.085
+variant: arctic_bm25 -> collection: comments_arctic_bm25, model: Snowflake/snowflake-arctic-embed-m-v1.5, sparse: Qdrant/bm25
+run saved: /Users/mariaivanova/learn-python/data/runs/arctic_bm25.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/arctic_bm25_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.229 ± 0.059
+precision@5    0.368 ± 0.055
+f1@5           0.223 ± 0.038
+recall@10      0.285 ± 0.062
+precision@10   0.267 ± 0.040
+f1@10          0.221 ± 0.032
+mrr            0.692 ± 0.085
+variant: arctic_haiku -> collection: comments_arctic_haiku, model: Snowflake/snowflake-arctic-embed-m-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/arctic_haiku.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.250 ± 0.064
+precision@5    0.441 ± 0.065
+f1@5           0.259 ± 0.045
+recall@10      0.390 ± 0.071
+precision@10   0.375 ± 0.050
+f1@10          0.315 ± 0.043
+mrr            0.758 ± 0.080
+variant: arctic_haiku_hyde -> collection: comments_arctic_haiku, model: Snowflake/snowflake-arctic-embed-m-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_hyde.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_hyde_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.231 ± 0.060
+precision@5    0.414 ± 0.066
+f1@5           0.241 ± 0.046
+recall@10      0.324 ± 0.069
+precision@10   0.335 ± 0.055
+f1@10          0.271 ± 0.045
+mrr            0.663 ± 0.091
+rerank scores from cache: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_bge_rerank_scores.csv
+variant: arctic_haiku_bge -> collection: comments_arctic_haiku, model: Snowflake/snowflake-arctic-embed-m-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_bge.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_bge_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.288 ± 0.064
+precision@5    0.472 ± 0.057
+f1@5           0.289 ± 0.043
+recall@10      0.428 ± 0.070
+precision@10   0.404 ± 0.048
+f1@10          0.340 ± 0.039
+mrr            0.829 ± 0.068
+rerank scores from cache: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_cohere_rerank_scores.csv
+variant: arctic_haiku_cohere -> collection: comments_arctic_haiku, model: Snowflake/snowflake-arctic-embed-m-v1.5, sparse: none
+run saved: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_cohere.csv (94 queries)
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/arctic_haiku_cohere_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.360 ± 0.066
+precision@5    0.643 ± 0.061
+f1@5           0.378 ± 0.044
+recall@10      0.502 ± 0.067
+precision@10   0.509 ± 0.059
+f1@10          0.412 ± 0.037
+mrr            0.932 ± 0.046
+variant: grep_agent -> from saved run: /Users/mariaivanova/learn-python/data/runs/grep_agent.csv
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/grep_agent_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.343 ± 0.066
+precision@5    0.646 ± 0.071
+f1@5           0.369 ± 0.048
+recall@10      0.394 ± 0.065
+precision@10   0.422 ± 0.060
+f1@10          0.335 ± 0.039
+mrr            0.924 ± 0.059
+variant: grep_agent_sorted -> from saved run: /Users/mariaivanova/learn-python/data/runs/grep_agent_sorted.csv
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/grep_agent_sorted_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.320 ± 0.059
+precision@5    0.614 ± 0.067
+f1@5           0.348 ± 0.043
+recall@10      0.394 ± 0.060
+precision@10   0.436 ± 0.062
+f1@10          0.343 ± 0.040
+mrr            0.935 ± 0.052
+variant: grep_rag_agent -> from saved run: /Users/mariaivanova/learn-python/data/runs/grep_rag_agent.csv
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/grep_rag_agent_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.366 ± 0.067
+precision@5    0.690 ± 0.067
+f1@5           0.395 ± 0.046
+recall@10      0.471 ± 0.066
+precision@10   0.525 ± 0.065
+f1@10          0.411 ± 0.040
+mrr            0.942 ± 0.048
+variant: grep_rag_agent_10 -> from saved run: /Users/mariaivanova/learn-python/data/runs/grep_rag_agent_10.csv
+per-query scores saved: /Users/mariaivanova/learn-python/data/runs/grep_rag_agent_10_per_query.csv
+
+evaluated: 69 pointed queries, skipped (no relevant): none
+avg relevant per query: 15.8
+
+recall@5       0.377 ± 0.067
+precision@5    0.710 ± 0.066
+f1@5           0.408 ± 0.047
+recall@10      0.494 ± 0.068
+precision@10   0.542 ± 0.062
+f1@10          0.429 ± 0.039
+mrr            0.949 ± 0.046

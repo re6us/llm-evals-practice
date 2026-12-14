@@ -1,0 +1,36 @@
+grep_rag_agent vs grep_agent, 69 queries, paired
+
+metric        grep_agentgrep_rag_agent               diff   better/worse/same  verdict
+recall@5           0.346     0.370    +0.024 ± 0.033    24 /  15 /  30      noise
+precision@5        0.646     0.690    +0.043 ± 0.055    24 /  15 /  30      noise
+f1@5               0.372     0.399    +0.027 ± 0.036    24 /  15 /  30      noise
+recall@10          0.398     0.477    +0.079 ± 0.043    36 /  13 /  20      real
+precision@10       0.422     0.525    +0.103 ± 0.045    36 /  13 /  20      real
+f1@10              0.337     0.415    +0.078 ± 0.037    36 /  13 /  20      real
+mrr                0.924     0.942    +0.018 ± 0.049     4 /   3 /  62      noise
+
+biggest gains in recall@10:
+  q014  0.00 -> 0.83  (+0.83)  should you tell website owners their site is infected if attackers already know
+  q008  0.50 -> 1.00  (+0.50)  do results from mouse studies translate to humans
+  q007  0.50 -> 1.00  (+0.50)  how reliable is ancient DNA for confirming origin myths
+  q030  0.44 -> 0.78  (+0.33)  can claude make interface prototypes without a design tool
+  q063  0.05 -> 0.37  (+0.32)  does rust make ai written software trustworthy
+biggest losses in recall@10:
+  q011  1.00 -> 0.75  (-0.25)  how much of post training is reinforcement learning these days
+  q012  0.50 -> 0.25  (-0.25)  do people actually read what they agree to in consent dialogs
+  q067  0.40 -> 0.20  (-0.20)  is lisp easier to learn than haskell
+  q036  1.00 -> 0.80  (-0.20)  is there evidence ai caused the aviation outage
+  q069  0.50 -> 0.33  (-0.17)  can ordinary code define a languages type rules
+
+biggest gains in mrr:
+  q014  0.00 -> 1.00  (+1.00)  should you tell website owners their site is infected if attackers already know
+  q058  0.20 -> 1.00  (+0.80)  should you stop posting online if everything gets used for training
+  q049  0.25 -> 1.00  (+0.75)  could losing huang cause the ai bubble to burst
+  q012  0.33 -> 0.50  (+0.17)  do people actually read what they agree to in consent dialogs
+  q069  1.00 -> 1.00  (+0.00)  can ordinary code define a languages type rules
+biggest losses in mrr:
+  q008  1.00 -> 0.50  (-0.50)  do results from mouse studies translate to humans
+  q061  1.00 -> 0.50  (-0.50)  what obstacles come up when reviving old games
+  q065  1.00 -> 0.50  (-0.50)  will faster rust compilation reach the official toolchain
+  q001  1.00 -> 1.00  (+0.00)  is it risky that a desktop AI app can reach my ssh agent
+  q002  1.00 -> 1.00  (+0.00)  is DNSSEC worth deploying in practice

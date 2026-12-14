@@ -1,0 +1,36 @@
+grep_rag_agent vs arctic_haiku_cohere, 69 queries, paired
+
+metric        arctic_haiku_coheregrep_rag_agent               diff   better/worse/same  verdict
+recall@5           0.364     0.370    +0.006 ± 0.049    22 /  11 /  36      noise
+precision@5        0.643     0.690    +0.046 ± 0.049    22 /  11 /  36      noise
+f1@5               0.382     0.399    +0.017 ± 0.032    22 /  11 /  36      noise
+recall@10          0.507     0.477    -0.031 ± 0.049    18 /  24 /  27      noise
+precision@10       0.509     0.525    +0.016 ± 0.039    18 /  24 /  27      noise
+f1@10              0.416     0.415    -0.001 ± 0.031    18 /  24 /  27      noise
+mrr                0.932     0.942    +0.010 ± 0.070     8 /   6 /  55      noise
+
+biggest gains in recall@10:
+  q030  0.33 -> 0.78  (+0.44)  can claude make interface prototypes without a design tool
+  q025  0.11 -> 0.37  (+0.26)  how strictly should writers follow standard language rules
+  q026  0.14 -> 0.36  (+0.23)  are we describing ai too much like a person
+  q014  0.67 -> 0.83  (+0.17)  should you tell website owners their site is infected if attackers already know
+  q016  0.42 -> 0.58  (+0.17)  will regulating ai in the us just push everyone to chinese models
+biggest losses in recall@10:
+  q020  1.00 -> 0.00  (-1.00)  how much of my index fund is in ai companies
+  q035  1.00 -> 0.00  (-1.00)  will ai companies end up taxing all software written
+  q067  0.60 -> 0.20  (-0.40)  is lisp easier to learn than haskell
+  q012  0.50 -> 0.25  (-0.25)  do people actually read what they agree to in consent dialogs
+  q021  0.56 -> 0.33  (-0.22)  does the s1 show what anthropic really pays for compute
+
+biggest gains in mrr:
+  q003  0.11 -> 1.00  (+0.89)  how should developers handle ssh keys they no longer need
+  q057  0.33 -> 1.00  (+0.67)  does an ai generated website make you trust a product less
+  q049  0.33 -> 1.00  (+0.67)  could losing huang cause the ai bubble to burst
+  q069  0.50 -> 1.00  (+0.50)  can ordinary code define a languages type rules
+  q042  0.50 -> 1.00  (+0.50)  are rising memory prices making home upgrades unaffordable
+biggest losses in mrr:
+  q020  1.00 -> 0.00  (-1.00)  how much of my index fund is in ai companies
+  q035  1.00 -> 0.00  (-1.00)  will ai companies end up taxing all software written
+  q008  1.00 -> 0.50  (-0.50)  do results from mouse studies translate to humans
+  q012  1.00 -> 0.50  (-0.50)  do people actually read what they agree to in consent dialogs
+  q061  1.00 -> 0.50  (-0.50)  what obstacles come up when reviving old games
